@@ -40,18 +40,12 @@
 <body><header class="bar"><div class="bar-inner"><div class="brand">Nyades - BodyPen</div><nav class="langs"><a href="../en/" lang="en">English</a> <span aria-current="page">日本語</span> <a href="../ko/" lang="ko">한국어</a> <a href="../ru/" lang="ru">Русский</a> </nav><a class="booth" href="https://nyades.booth.pm/items/9030536">BOOTH ↗</a></div></header>
 <main><section class="card"><h1>Nyades - BodyPen</h1><a class="booth large" href="https://nyades.booth.pm/items/9030536">BOOTHで見る ↗</a></section>
 <section class="card" id="changelog"><h2>更新履歴</h2>
-<article id="v1-0-8">
-<h3>1.0.8</h3>
-<p>1.0.7b からの変更点</p>
-<ul>
-<li><p><strong>選んだアバターですぐにテスト</strong><br>「Play Modeでテスト」は、BodyPen のインスペクターでメッシュ一覧の上にあります。選択したアバターだけがテスト対象です。ヒューマノイドアバターは開始直後から全身が Game ビューに収まり、カメラを手動で動かすこともできます。終了すると、アバター、カメラ、Play Mode の設定が元に戻ります。</p><p>顔に反応しなかった一部のエミュレーターでも、顔への描画、消しゴム、全消去が使えるようになりました。アバターが動いたり表情が変わったりしても、マウスで狙った位置に描画・マスク編集ができます。操作には Gesture Manager や Av3Emulator が使えます。AvaPo の PhysBone 操作も引き続き利用できます。描画がオフの場合は、理由とテスト中だけ有効にする方法がインスペクターに表示されます。</p></li>
-<li><p><strong>VRChat での描画の修正</strong><br>余計な線が出たり、全消去を選んでいないのにペイントが消えたりすることがありました。今回、無効な接触が原因で起きるケースを修正しました。</p></li>
-<li><p><strong>初期ペイントの保存</strong><br>起動時に表示したいペイントは、初期ペイントとして保存できます。メッシュの順番を変えても、保存したペイントは正しい面に残ります。ペイントをすべて消して保存すると、次回は何も描かれていない状態で始まります。</p><p>UV の変更後に保存し直す必要がある場合は、BodyPen が案内します。テストを再起動しても編集内容は引き継がれます。終了後は、保存した設定とペイントを一度の Undo でまとめて元に戻せます。</p></li>
-<li><p><strong>Hierarchy から描画面を追加</strong><br>メッシュを右クリックして「Nyades → BodyPen → Add Component」を選ぶと、既存の BodyPen 設定に追加できます。追加済みなら、インスペクターでその行が開きます。UV Island Editor や Material Slot Remap で編集した後の面にも引き続き描画できます。</p></li>
-<li><p><strong>初回ビルドの待ち時間を短縮</strong><br>アバターの初回ビルドで、BodyPen のシェーダーをコンパイルする時間が短くなりました。特に描画対象のメッシュが少ない場合に効果があります。メッシュが一つのテストでは、描画用シェーダーのコンパイル時間が約6分から約1秒に短縮されました。</p></li>
-<li><p><strong>ビルド時の互換性</strong><br>BodyPen と VRCFury SPS を同じメッシュで使うとビルドに失敗する問題を修正しました。アトラスサイズを小さくしたり BodyPen を再インポートしたりする必要がある場合は、Unity が案内します。VRChat SDK は安定版 3.10.6 以降で使えます。Base と Avatars の両方を更新してください。</p></li>
-</ul>
-</article>
+<article id="v1-0-8"><h3>1.0.8</h3><p class="text">・Unity でのテストを改善。 「Play Modeでテスト」がメッシュ一覧の上に移動し、選択したヒューマノイドアバターの全身が開始直後から画面に収まります。一部のエミュレーターで反応しなかった顔にも、描画・消しゴム・全消去が使えます。マウス描画とマスクは現在のポーズに追従します。Gesture Manager と Av3Emulator に対応し、AvaPo の PhysBone 操作も使えます。描画できない場合はインスペクターに原因と対処方法を表示します。終了するとアバター、カメラ、Play Mode の設定が元に戻ります。
+・VRChat での描画を修正。 一部の接触で余計な線が出たり、ペイントが意図せず消えたりする問題を修正しました。
+・初期ペイントの保存を修正。 メッシュの順番を変えても初期ペイントは正しい面に残ります。完全に消した面を初期ペイントとして保存すると、次回は何も描かれていない状態から始まります。UV の変更後に保存し直す必要があれば案内します。テスト終了後、保存した設定とペイントを一度に元に戻せます。
+・Hierarchy からメッシュを追加。 メッシュを右クリックして「Nyades → BodyPen → Add Component」を選ぶと既存の設定に追加できます。追加済みの場合は、その行を開きます。UV Island Editor や Material Slot Remap で編集した面にも描画できます。
+・初回ビルドのシェーダーコンパイルを高速化。 描画対象のメッシュが少ないほど効果がわかりやすくなります。メッシュが一つのテストでは、描画用シェーダーのコンパイル時間が約6分から約1秒に短縮されました。
+・VRCFury SPS との互換性を修正。 同じメッシュで BodyPen と VRCFury SPS を使ってもアバターをビルドできます。アトラスサイズの縮小や再インポートが必要な場合は Unity が案内します。VRChat SDK は Base と Avatars の両方に安定版 3.10.6 以降を使えます。</p></article>
 <article id="v1-0-7b"><h3>v1.0.7b (2026年11月27日)</h3><p class="text">・「＋」ボタンとドラッグ＆ドロップでメッシュを最大32個まで追加できるよう修正しました。
 ・Av3Emulatorのミラー側にブラシの接触情報が届かず、描画できない問題を修正しました。
 ・BodyPenのプレビューは、インスペクターの「Test in Play Mode」ボタンから起動するようになりました。</p></article>
