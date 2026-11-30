@@ -81,7 +81,41 @@ BodyPen adds surface painting to your VRChat avatar’s body and clothing. Touch
 14. Under “Paint Material”, change how the paint looks, how long it stays, and its texture.</p></section><section class="card"><h2>Compatibility and limitations</h2><p class="text">• Each client accumulates its own ink history. Late joiners do not receive previous drawings.
 • Identical avatar copies may interfere through shared shader transport names.
 • Compatibility with all avatars, stable clients or older SDKs is not guaranteed. In case of errors, contact me on BOOTH or Discord.</p></section><section class="card" id="changelog"><h2>Changelog</h2>
-<article id="v1-0-8"><h3>1.0.8</h3><ul><li>Fixed avatar builds failing when BodyPen and VRCFury SPS use the same mesh.</li><li>Start from Test in Play Mode at the top of the Inspector. The camera frames your avatar immediately, and the test applies only to the avatar you selected.</li><li>Draw, erase, and clear on surfaces that some emulators previously missed. Brush hits and mask selection follow the avatar’s current pose.</li><li>Initial Paint stays with the right mesh when you reorder the list. Saving a fully cleared surface removes its old starting paint. Saved preview changes can be undone together after you exit Play Mode.</li><li>Right-click a mesh and choose Nyades → BodyPen → Add Component to add it to an existing setup without creating a second one. If a test cannot start, the Inspector explains the problem and offers a fix when available.</li><li>The first avatar build compiles fewer ink-atlas shader passes, especially for setups with only one or a few meshes. BodyPen uses the final mesh layout with UV Island Editor or Material Slot Remap.</li><li>Invalid contact data is ignored before it can produce stray strokes or clear paint. The SDK warning now points to stable VRChat SDK 3.10.6 or newer for both Base and Avatars.</li></ul></article>
+<article id="v1-0-8">
+<h3>1.0.8</h3>
+<p>Changes since 1.0.7b.</p>
+<h4>Play Mode</h4>
+<ul>
+<li>Test in Play Mode is now at the top of the Inspector. The Game camera frames the humanoid avatar from the first rendered frame and keeps your manual camera movements.</li>
+<li>BodyPen tests only the selected avatar. Regular Play and previews started by other tools leave BodyPen’s drawing setup inactive.</li>
+<li>The camera keeps AvaPo’s PhysBone controls available. When the test ends, Unity restores the Edit Mode avatar, the camera, and the original Play Mode settings, even if the Inspector is out of focus.</li>
+<li>Color and eraser shortcuts in the Inspector are optional. You can hide them and still use the avatar’s in-game menu and palette.</li>
+<li>Gesture Manager can connect with the shortcuts and camera controls turned off. Use Connect Gesture Manager to repair a missing connection. If Av3Emulator is active on the avatar, it keeps control.</li>
+<li>The Inspector explains a blocked test, for example when the setup is incomplete, duplicated, or disabled, or no meshes are assigned. It offers repairs when available, including reimporting a shader that failed to load.</li>
+<li>If BodyPen, Drawing, or Allow self is off, Play Mode shows which setting is blocking the tool. Use Enable for this test to try it temporarily.</li>
+<li>Restart Play Mode keeps your edits while applying changes that need a fresh build. After you exit, saved settings and starting paint can be undone together in one Undo step.</li>
+</ul>
+<h4>Drawing and Initial Paint</h4>
+<ul>
+<li>Draw, erase, and clear on surfaces that some emulators previously missed, including the face.</li>
+<li>Mouse strokes and mask editing match the posed mesh, including bone motion, blend shapes, and avatar scale.</li>
+<li>Invalid contact data is ignored to prevent stray strokes and unintended clears from malformed contacts.</li>
+<li>Initial Paint stays with the correct mesh after you reorder rows or leave gaps in the list. Saving paint updates only the material slots that participated in drawing.</li>
+<li>Save a fully erased surface to remove its previous Initial Paint. It starts blank the next time.</li>
+<li>Newly saved Initial Paint checks the mesh’s UV layout before applying. If the UVs have changed, BodyPen warns you. Previously saved paint remains supported.</li>
+<li>Meshes that share a paint area now share one saved texture. If BodyPen can no longer match a saved painting to a unique mesh, the texture remains available in the project.</li>
+</ul>
+<h4>Setup and avatar builds</h4>
+<ul>
+<li>Right-click a mesh in the Hierarchy and choose Nyades → BodyPen → Add Component. It adds or opens that mesh in the existing setup. Using the command on an avatar with just one eligible mesh assigns it automatically.</li>
+<li>Fixed avatar builds failing when BodyPen and VRCFury SPS use the same mesh.</li>
+<li>BodyPen paints the final mesh after UV Island Editor or Material Slot Remap changes.</li>
+<li>The first avatar build compiles fewer paint shader passes, especially with one or a few meshes. BodyPen falls back to the original shader if the smaller one fails to import.</li>
+<li>If the UV packing library is unavailable or the selected atlas exceeds the GPU’s texture limit, the avatar can still build with BodyPen omitted. The warning tells you to reimport BodyPen or lower the atlas size.</li>
+<li>If BodyPen is skipped during a build, its unused menus, palette, and contacts are cleaned up while keeping your own avatar objects.</li>
+<li>The SDK warning points to VRChat SDK 3.10.6 or newer for both Base and Avatars. The stable release supports Material Contacts.</li>
+</ul>
+</article>
 <article id="v1-0-7b"><h3>1.0.7b (Nov 27, 2026)</h3><p class="text">• The + button and drag-and-drop can now add up to 32 meshes.
 • Fixed missing brush contact data on the Av3Emulator mirror during Play Mode preview.
 • Start BodyPen preview with its own Test in Play Mode button.</p></article>
