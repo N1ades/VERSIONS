@@ -9,7 +9,7 @@
   gtag('config', 'G-2H9EZK17E5');
 </script>
 <title>Nyades - BodyPen</title><meta name="description" content="Paint directly on your avatar in VRChat.">
-<link rel="canonical" href="https://n1ades.github.io/VERSIONS/BodyPen/en/"><link rel="alternate" hreflang="ja" href="https://nyades.booth.pm/items/9030536"><link rel="alternate" hreflang="en" href="https://n1ades.github.io/VERSIONS/BodyPen/en/"><link rel="alternate" hreflang="ru" href="https://n1ades.github.io/VERSIONS/BodyPen/ru/"><link rel="alternate" hreflang="ko" href="https://n1ades.github.io/VERSIONS/BodyPen/ko/"><style>
+<link rel="canonical" href="https://n1ades.github.io/VERSIONS/BodyPen/en/"><link rel="alternate" hreflang="ja" href="https://n1ades.github.io/VERSIONS/BodyPen/ja/"><link rel="alternate" hreflang="en" href="https://n1ades.github.io/VERSIONS/BodyPen/en/"><link rel="alternate" hreflang="ru" href="https://n1ades.github.io/VERSIONS/BodyPen/ru/"><link rel="alternate" hreflang="ko" href="https://n1ades.github.io/VERSIONS/BodyPen/ko/"><style>
   :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #757575; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #16171a; --card: #202227; --text: #e8e8ea; --muted: #9a9ca3; --line: #33353c; --link: #5cb8ff; }
@@ -80,24 +80,40 @@ BodyPen adds surface painting to your VRChat avatar’s body and clothing. Touch
 13. To keep changes made in Play Mode, enable “Save values to component” under “Unity Play Mode”.
 14. Under “Paint Material”, change how the paint looks, how long it stays, and its texture.</p></section><section class="card"><h2>Compatibility and limitations</h2><p class="text">• Each client accumulates its own ink history. Late joiners do not receive previous drawings.
 • Identical avatar copies may interfere through shared shader transport names.
-• Compatibility with all avatars, stable clients or older SDKs is not guaranteed. In case of errors, contact me on BOOTH or Discord.</p></section><section class="card"><h2>Changelog</h2><p class="text">1.0.7b (Nov 27, 2026)<br>• The + button and drag-and-drop can now add up to 32 meshes.<br>• Fixed missing brush contact data on the Av3Emulator mirror during Play Mode preview.<br>• Start BodyPen preview with its own Test in Play Mode button.<br><br>1.0.7 (Nov 24, 2026)<br>• <strong>Variable brush width.</strong> Lines get thicker as the finger approaches the surface. Minimum width is adjustable from 5–100%, defaulting to 30%. Connecting stroke segments taper too.<br>• <strong>VRC Light Volumes support.</strong> Paint responds to Light Volumes in supported worlds, with light probes as the fallback.<br>• <strong>d4rkAvatarOptimizer compatibility fixes.</strong> Fixed shader processing issues that could stop avatar builds, make merged meshes disappear, reset shader properties, or prevent drawing.<br>• <strong>Fixed stacked UVs in link groups.</strong> Mirrored halves, shoes, repeated parts and double-sided surfaces receive separate atlas space while linking to their corresponding surfaces on other meshes. Matching supports moved, rotated and scaled copies.<br>• <strong>Fixed posed and scaled mesh picking.</strong> The eyedropper, hover highlight, mask editor and capture bounds now follow the avatar’s current pose and scale correctly.<br>• <strong>Improved Inspector hover.</strong> Highlights follow the mouse across mesh cards and update as the avatar moves.<br>• <strong>Improved eyedropper cursor.</strong> The dropper tip now marks the actual sampling position.<br>• <strong>Isolated Play Mode mouse contacts.</strong> Mouse painting uses a dedicated BodyPen contact tag to avoid triggering unrelated touch gimmicks. Receivers already using all 16 tags retain the previous behavior.<br>• <strong>Fixed the Play Mode helper triggering Avatar Optimizer’s unknown-component warning.</strong> The helper now lives outside the avatar hierarchy.<br>• <strong>Fixed hand-protection build failures.</strong> Missing hand bones disable self-paint protection with a warning so the avatar can continue building.<br>• <strong>Fixed palette attachment.</strong> The palette respects its Modular Avatar Bone Proxy target, including custom hierarchy paths. Unresolved proxies are handled to avoid the MA-1100 error.<br><br>1.0.6 (Nov 7)<br>• Link group: a new option that links two meshes with similar UVs, so drawing is mirrored onto every mesh in the selected group.<br>• Maximum mesh count raised from 16 to 32.<br>• Hands no longer paint themselves (option).<br>• Reduced the chance of conflicts with other players using this prefab. Friends now use a camera too instead of GrabPass.<br>• Improved UV packing and fixed various edge cases. Problem meshes are left out with a message so the avatar build can continue where possible.<br><br>1.0.5 (Nov 2)
-• Linux Unity Editor support (paint UV generation and shaders).
+• Compatibility with all avatars, stable clients or older SDKs is not guaranteed. In case of errors, contact me on BOOTH or Discord.</p></section><section class="card" id="changelog"><h2>Changelog</h2>
+<article id="v1-0-8"><h3>1.0.8</h3><ul><li>Start from Test in Play Mode at the top of the Inspector. The camera frames your avatar immediately, and the test applies only to the avatar you selected.</li><li>Draw, erase, and clear on surfaces that some emulators previously missed. Brush hits and mask selection follow the avatar’s current pose.</li><li>Initial Paint stays with the right mesh when you reorder the list. Saving a fully cleared surface removes its old starting paint. Saved preview changes can be undone together after you exit Play Mode.</li><li>Right-click a mesh and choose Nyades → BodyPen → Add Component to add it to an existing setup without creating a second one. If a test cannot start, the Inspector explains the problem and offers a fix when available.</li><li>The first avatar build compiles fewer ink-atlas shader passes, especially for setups with only one or a few meshes. BodyPen uses the final mesh layout with UV Island Editor or Material Slot Remap.</li><li>Invalid contact data is ignored before it can produce stray strokes or clear paint. The SDK warning now points to stable VRChat SDK 3.10.6 or newer for both Base and Avatars.</li></ul></article>
+<article id="v1-0-7b"><h3>1.0.7b (Nov 27, 2026)</h3><p class="text">• The + button and drag-and-drop can now add up to 32 meshes.
+• Fixed missing brush contact data on the Av3Emulator mirror during Play Mode preview.
+• Start BodyPen preview with its own Test in Play Mode button.</p></article>
+<article id="v1-0-7"><h3>1.0.7 (Nov 24, 2026)</h3><p class="text">• &lt;strong&gt;Variable brush width.&lt;/strong&gt; Lines get thicker as the finger approaches the surface. Minimum width is adjustable from 5–100%, defaulting to 30%. Connecting stroke segments taper too.
+• &lt;strong&gt;VRC Light Volumes support.&lt;/strong&gt; Paint responds to Light Volumes in supported worlds, with light probes as the fallback.
+• &lt;strong&gt;d4rkAvatarOptimizer compatibility fixes.&lt;/strong&gt; Fixed shader processing issues that could stop avatar builds, make merged meshes disappear, reset shader properties, or prevent drawing.
+• &lt;strong&gt;Fixed stacked UVs in link groups.&lt;/strong&gt; Mirrored halves, shoes, repeated parts and double-sided surfaces receive separate atlas space while linking to their corresponding surfaces on other meshes. Matching supports moved, rotated and scaled copies.
+• &lt;strong&gt;Fixed posed and scaled mesh picking.&lt;/strong&gt; The eyedropper, hover highlight, mask editor and capture bounds now follow the avatar’s current pose and scale correctly.
+• &lt;strong&gt;Improved Inspector hover.&lt;/strong&gt; Highlights follow the mouse across mesh cards and update as the avatar moves.
+• &lt;strong&gt;Improved eyedropper cursor.&lt;/strong&gt; The dropper tip now marks the actual sampling position.
+• &lt;strong&gt;Isolated Play Mode mouse contacts.&lt;/strong&gt; Mouse painting uses a dedicated BodyPen contact tag to avoid triggering unrelated touch gimmicks. Receivers already using all 16 tags retain the previous behavior.
+• &lt;strong&gt;Fixed the Play Mode helper triggering Avatar Optimizer’s unknown-component warning.&lt;/strong&gt; The helper now lives outside the avatar hierarchy.
+• &lt;strong&gt;Fixed hand-protection build failures.&lt;/strong&gt; Missing hand bones disable self-paint protection with a warning so the avatar can continue building.
+• &lt;strong&gt;Fixed palette attachment.&lt;/strong&gt; The palette respects its Modular Avatar Bone Proxy target, including custom hierarchy paths. Unresolved proxies are handled to avoid the MA-1100 error.</p></article>
+<article id="v1-0-6"><h3>1.0.6 (Nov 7)</h3><p class="text">• Link group: a new option that links two meshes with similar UVs, so drawing is mirrored onto every mesh in the selected group.
+• Maximum mesh count raised from 16 to 32.
+• Hands no longer paint themselves (option).
+• Reduced the chance of conflicts with other players using this prefab. Friends now use a camera too instead of GrabPass.
+• Improved UV packing and fixed various edge cases. Problem meshes are left out with a message so the avatar build can continue where possible.</p></article>
+<article id="v1-0-5"><h3>1.0.5 (Nov 2)</h3><p class="text">• Linux Unity Editor support (paint UV generation and shaders).
 • Fixed paint landing on masked areas such as eyes on face-tracking avatars.
 • Fixed BodyPen turning itself off on Japanese, Korean and other non-English Windows when the project path contains non-English characters.
-• Fixed avatar upload failing with "script class layout is incompatible" after updating BodyPen.
-1.0.4 (Nov 1)
-• More reliable setup through the prefab: incomplete setups are recovered and local prefab settings are kept.
-• Better paint UV atlas packing.
-1.0.3 (Oct 31)
-• Fixed paint filling body parts by itself, seen by other players in some worlds. Capture now runs after world light effects (queue configurable in Advanced).
+• Fixed avatar upload failing with &quot;script class layout is incompatible&quot; after updating BodyPen.</p></article>
+<article id="v1-0-4"><h3>1.0.4 (Nov 1)</h3><p class="text">• More reliable setup through the prefab: incomplete setups are recovered and local prefab settings are kept.
+• Better paint UV atlas packing.</p></article>
+<article id="v1-0-3"><h3>1.0.3 (Oct 31)</h3><p class="text">• Fixed paint filling body parts by itself, seen by other players in some worlds. Capture now runs after world light effects (queue configurable in Advanced).
 • Fixed paint/clears leaking from other BodyPen avatars.
-• Package updates reload the DLLs automatically.
-1.0.2 (Oct 31)
-• Fixed random noise and sudden clears. (problem still exists in this version look for 1.0.3)
-1.0.1 (Oct 30)
-• Menu settings are saved between sessions. If the BodyPen object is off, it starts off.
-1.0.0 (Oct 30)
-• First release.</p></section><section class="card"><h2>Terms and support</h2><p class="text">For the purchaser’s own VRChat avatars. Redistribution, sharing and resale of the tool, installed files, unitypackage or DLLs are prohibited. Third-party avatar, clothing and shader terms also apply.
+• Package updates reload the DLLs automatically.</p></article>
+<article id="v1-0-2"><h3>1.0.2 (Oct 31)</h3><p class="text">• Fixed random noise and sudden clears. (problem still exists in this version look for 1.0.3)</p></article>
+<article id="v1-0-1"><h3>1.0.1 (Oct 30)</h3><p class="text">• Menu settings are saved between sessions. If the BodyPen object is off, it starts off.</p></article>
+<article id="v1-0-0"><h3>1.0.0 (Oct 30)</h3><p class="text">• First release.</p></article>
+</section><section class="card"><h2>Terms and support</h2><p class="text">For the purchaser’s own VRChat avatars. Redistribution, sharing and resale of the tool, installed files, unitypackage or DLLs are prohibited. Third-party avatar, clothing and shader terms also apply.
 
 Contact the shop through BOOTH messages or Discord. Include Unity, SDK and BodyPen versions and a screenshot of the error.</p><p>Discord: <a href="https://discord.gg/wFjynVpjX8">discord.gg/wFjynVpjX8</a></p></section>
 <section class="card back"><p>Purchases and downloads are available on BOOTH.</p><a class="booth large" href="https://nyades.booth.pm/items/9030536?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=asset_translations&amp;utm_content=bodypen-en">Open on BOOTH ↗</a></section></main></body></html>
