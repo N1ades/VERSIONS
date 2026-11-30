@@ -81,26 +81,26 @@ BodyPen adds surface painting to your VRChat avatar’s body and clothing. Touch
 14. Under “Paint Material”, change how the paint looks, how long it stays, and its texture.</p></section><section class="card"><h2>Compatibility and limitations</h2><p class="text">• Each client accumulates its own ink history. Late joiners do not receive previous drawings.
 • Identical avatar copies may interfere through shared shader transport names.
 • Compatibility with all avatars, stable clients or older SDKs is not guaranteed. In case of errors, contact me on BOOTH or Discord.</p></section><section class="card" id="changelog"><h2>Changelog</h2>
-<article id="v1-0-8"><h3>1.0.8</h3><p class="text">• <strong>Improved testing in Unity.</strong> Test in Play Mode is now above the mesh list and immediately frames the selected humanoid avatar. Draw, erase, and clear on the face in emulators that previously missed it. The mouse brush and masks follow the avatar’s pose. The test works with Gesture Manager and Av3Emulator, and AvaPo’s PhysBone controls stay available. If drawing is blocked, the Inspector explains why and offers a fix when available. Exiting restores the avatar, camera, and Play Mode settings.
-• <strong>Fixed drawing issues in VRChat.</strong> Some contacts could leave an unwanted stroke or clear a painting unexpectedly. Those cases are fixed.
-• <strong>Fixed saving Initial Paint.</strong> Starting paint stays on the right mesh when you reorder the list. Fully clear a surface and save it as Initial Paint to start with a clean surface next time. BodyPen tells you if a UV change means you need to save again. You can undo saved settings and paint together after exiting the test.
-• <strong>Add meshes from the Hierarchy.</strong> Right-click a mesh and choose Nyades → BodyPen → Add Component to add it to your existing setup. If the mesh is already listed, the command opens its row. You can keep drawing on meshes edited with UV Island Editor or Material Slot Remap.
-• <strong>Faster shader compilation on the first build.</strong> The difference is clearest with one or a few meshes set up for drawing. In a one-mesh test, the paint shader’s compile time dropped from about six minutes to one second.
-• <strong>Fixed VRCFury SPS compatibility.</strong> The avatar builds when BodyPen and VRCFury SPS share a mesh. Unity warns you when you need to reduce the atlas size or reimport BodyPen. Stable VRChat SDK 3.10.6 or later works for both Base and Avatars.</p></article>
+<article id="v1-0-8"><h3>1.0.8</h3><p class="text">• Improved testing in Unity. Test in Play Mode is now above the mesh list and immediately frames the selected humanoid avatar. Draw, erase, and clear on the face in emulators that previously missed it. The mouse brush and masks follow the avatar’s pose. The test works with Gesture Manager and Av3Emulator, and AvaPo’s PhysBone controls stay available. If drawing is blocked, the Inspector explains why and offers a fix when available. Exiting restores the avatar, camera, and Play Mode settings.
+• Fixed drawing issues in VRChat. Some contacts could leave an unwanted stroke or clear a painting unexpectedly. Those cases are fixed.
+• Fixed saving Initial Paint. Starting paint stays on the right mesh when you reorder the list. Fully clear a surface and save it as Initial Paint to start with a clean surface next time. BodyPen tells you if a UV change means you need to save again. You can undo saved settings and paint together after exiting the test.
+• Add meshes from the Hierarchy. Right-click a mesh and choose Nyades → BodyPen → Add Component to add it to your existing setup. If the mesh is already listed, the command opens its row. You can keep drawing on meshes edited with UV Island Editor or Material Slot Remap.
+• Faster shader compilation on the first build. The difference is clearest with one or a few meshes set up for drawing. In a one-mesh test, the paint shader’s compile time dropped from about six minutes to one second.
+• Fixed VRCFury SPS compatibility. The avatar builds when BodyPen and VRCFury SPS share a mesh. Unity warns you when you need to reduce the atlas size or reimport BodyPen. Stable VRChat SDK 3.10.6 or later works for both Base and Avatars.</p></article>
 <article id="v1-0-7b"><h3>1.0.7b (Nov 27, 2026)</h3><p class="text">• The + button and drag-and-drop can now add up to 32 meshes.
 • Fixed missing brush contact data on the Av3Emulator mirror during Play Mode preview.
 • Start BodyPen preview with its own Test in Play Mode button.</p></article>
-<article id="v1-0-7"><h3>1.0.7 (Nov 24, 2026)</h3><p class="text">• <strong>Variable brush width.</strong> Lines get thicker as the finger approaches the surface. Minimum width is adjustable from 5–100%, defaulting to 30%. Connecting stroke segments taper too.
-• <strong>VRC Light Volumes support.</strong> Paint responds to Light Volumes in supported worlds, with light probes as the fallback.
-• <strong>d4rkAvatarOptimizer compatibility fixes.</strong> Fixed shader processing issues that could stop avatar builds, make merged meshes disappear, reset shader properties, or prevent drawing.
-• <strong>Fixed stacked UVs in link groups.</strong> Mirrored halves, shoes, repeated parts and double-sided surfaces receive separate atlas space while linking to their corresponding surfaces on other meshes. Matching supports moved, rotated and scaled copies.
-• <strong>Fixed posed and scaled mesh picking.</strong> The eyedropper, hover highlight, mask editor and capture bounds now follow the avatar’s current pose and scale correctly.
-• <strong>Improved Inspector hover.</strong> Highlights follow the mouse across mesh cards and update as the avatar moves.
-• <strong>Improved eyedropper cursor.</strong> The dropper tip now marks the actual sampling position.
-• <strong>Isolated Play Mode mouse contacts.</strong> Mouse painting uses a dedicated BodyPen contact tag to avoid triggering unrelated touch gimmicks. Receivers already using all 16 tags retain the previous behavior.
-• <strong>Fixed the Play Mode helper triggering Avatar Optimizer’s unknown-component warning.</strong> The helper now lives outside the avatar hierarchy.
-• <strong>Fixed hand-protection build failures.</strong> Missing hand bones disable self-paint protection with a warning so the avatar can continue building.
-• <strong>Fixed palette attachment.</strong> The palette respects its Modular Avatar Bone Proxy target, including custom hierarchy paths. Unresolved proxies are handled to avoid the MA-1100 error.</p></article>
+<article id="v1-0-7"><h3>1.0.7 (Nov 24, 2026)</h3><p class="text">• Variable brush width. Lines get thicker as the finger approaches the surface. Minimum width is adjustable from 5–100%, defaulting to 30%. Connecting stroke segments taper too.
+• VRC Light Volumes support. Paint responds to Light Volumes in supported worlds, with light probes as the fallback.
+• d4rkAvatarOptimizer compatibility fixes. Fixed shader processing issues that could stop avatar builds, make merged meshes disappear, reset shader properties, or prevent drawing.
+• Fixed stacked UVs in link groups. Mirrored halves, shoes, repeated parts and double-sided surfaces receive separate atlas space while linking to their corresponding surfaces on other meshes. Matching supports moved, rotated and scaled copies.
+• Fixed posed and scaled mesh picking. The eyedropper, hover highlight, mask editor and capture bounds now follow the avatar’s current pose and scale correctly.
+• Improved Inspector hover. Highlights follow the mouse across mesh cards and update as the avatar moves.
+• Improved eyedropper cursor. The dropper tip now marks the actual sampling position.
+• Isolated Play Mode mouse contacts. Mouse painting uses a dedicated BodyPen contact tag to avoid triggering unrelated touch gimmicks. Receivers already using all 16 tags retain the previous behavior.
+• Fixed the Play Mode helper triggering Avatar Optimizer’s unknown-component warning. The helper now lives outside the avatar hierarchy.
+• Fixed hand-protection build failures. Missing hand bones disable self-paint protection with a warning so the avatar can continue building.
+• Fixed palette attachment. The palette respects its Modular Avatar Bone Proxy target, including custom hierarchy paths. Unresolved proxies are handled to avoid the MA-1100 error.</p></article>
 <article id="v1-0-6"><h3>1.0.6 (Nov 7)</h3><p class="text">• Link group: a new option that links two meshes with similar UVs, so drawing is mirrored onto every mesh in the selected group.
 • Maximum mesh count raised from 16 to 32.
 • Hands no longer paint themselves (option).
