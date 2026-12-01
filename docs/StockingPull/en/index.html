@@ -75,7 +75,30 @@
 • Of the 12 grab regions, enable only those covered by the fabric.
 • Use Performance → Measure to compare your avatar’s PC performance ratings with and without the effect.</p></section>
 <section class="card"><h2>Changelog</h2>
-<p class="text">1.0.1 (Nov 28, 2026) — Fixed missing grab contacts.<br>
+<p class="text">1.0.2 (Nov 30, 2026)
+• Tears are saved when you leave a world or switch avatars. When you return to that avatar, you and other players can see them again.
+• Fixed flicker around saved tears.
+• Fixed frozen MMD facial expressions on avatars whose FX uses Write Defaults On.
+• Grabs use the visible fabric layer closest to the hand. A disabled mesh no longer intercepts the grab.
+• Added Enabled, Allow Self and Allow Others to the Stocking Pull menu.
+• Improved grabs on sleeves, calves and narrow cuffs.
+• Fixed missing grabbable areas on clothing that uses nested Modular Avatar armature merges.
+• Tear Protection now keeps protected fabric from stretching as well as tearing, including across UV seams.
+• New Tear Protection masks go in Assets/Nyades/Tear Protection with the mesh name in the filename.
+• Fixed mouse grabs, mask display and mesh previews on scaled avatars.
+• Improved the contrast of exposed threads and stitches on light fabrics.
+• Decals align more closely with lilToon and Poiyomi fabrics, reducing gaps on unstretched areas.
+• Added automatic detection for compatible lilToon and Poiyomi shader mods, including FresnelAlphaEx 1.1 and Poiyomi mods locked with Thry.
+• Add Component reuses one Stocking Pull prefab per avatar. Adding another mesh keeps the existing setup name and material assignments.
+• When you add a mesh, Stocking Pull automatically selects every slot with a compatible material.
+• Builds respect Modular Avatar object toggles and animated material swaps.
+• The Meshes list explains why a slot cannot be enabled.
+• Added optimization toggles under Advanced.
+• Lock preserves constraint targets and garment visibility. Unlock restores the original setup name.
+• Synced parameters now use 59 bits for one grab, down from 68, and 66 bits for two grabs, down from 76.
+• Build time dropped from 231.3 to 38.5 seconds with lilToon and from 133.5 to 37.0 seconds with Poiyomi. Fixed shader compilation errors on Unity OpenGL Core.
+• Requires Modular Avatar 1.19.0 or later and VRChat SDK Base and Avatars 3.10.6 or later. Updated the four install guides.
+1.0.1 (Nov 28, 2026) — Fixed missing grab contacts.
 1.0.0 (Nov 28, 2026) — Initial release.</p></section>
 <section class="card"><h2>Terms and support</h2>
 <h3>Terms of use</h3><p class="text">For the purchaser’s own VRChat avatars. Redistribution, sharing and resale of the tool, installed files, unitypackage or DLLs are prohibited. Third-party avatar, clothing and shader terms also apply.</p>
