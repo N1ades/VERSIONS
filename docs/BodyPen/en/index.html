@@ -81,9 +81,9 @@ BodyPen adds surface painting to your VRChat avatar’s body and clothing. Touch
 14. Under “Paint Material”, change how the paint looks, how long it stays, and its texture.</p></section><section class="card"><h2>Compatibility and limitations</h2><p class="text">• Each client accumulates its own ink history. Late joiners do not receive previous drawings.
 • Identical avatar copies may interfere through shared shader transport names.
 • Compatibility with all avatars, stable clients or older SDKs is not guaranteed. In case of errors, contact me on BOOTH or Discord.</p></section><section class="card" id="changelog"><h2>Changelog</h2>
-<article id="v1-0-8a"><h3>1.0.8a</h3><p class="text">• Turning off BodyPen enabled now hides the palette and stops it from responding to touch.
+<article id="v1-0-8a"><h3>1.0.8a (Nov 30, 2026)</h3><p class="text">• Turning off BodyPen enabled now hides the palette and stops it from responding to touch.
 • If Hide palette was on, the palette stays hidden when you turn BodyPen back on.</p></article>
-<article id="v1-0-8"><h3>1.0.8</h3><p class="text">• Improved testing in Unity. Test in Play Mode is now above the mesh list and immediately frames the selected humanoid avatar. Draw, erase, and clear on the face in emulators that previously missed it. The mouse brush and masks follow the avatar’s pose. The test works with Gesture Manager and Av3Emulator, and AvaPo’s PhysBone controls stay available. If drawing is blocked, the Inspector explains why and offers a fix when available. Exiting restores the avatar, camera, and Play Mode settings.
+<article id="v1-0-8"><h3>1.0.8 (Nov 30, 2026)</h3><p class="text">• Improved testing in Unity. Test in Play Mode is now above the mesh list and immediately frames the selected humanoid avatar. Draw, erase, and clear on the face in emulators that previously missed it. The mouse brush and masks follow the avatar’s pose. The test works with Gesture Manager and Av3Emulator, and AvaPo’s PhysBone controls stay available. If drawing is blocked, the Inspector explains why and offers a fix when available. Exiting restores the avatar, camera, and Play Mode settings.
 • Fixed drawing issues in VRChat. Some contacts could leave an unwanted stroke or clear a painting unexpectedly. Those cases are fixed.
 • Fixed saving Initial Paint. Starting paint stays on the right mesh when you reorder the list. Fully clear a surface and save it as Initial Paint to start with a clean surface next time. BodyPen tells you if a UV change means you need to save again. You can undo saved settings and paint together after exiting the test.
 • Add meshes from the Hierarchy. Right-click a mesh and choose Nyades → BodyPen → Add Component to add it to your existing setup. If the mesh is already listed, the command opens its row. You can keep drawing on meshes edited with UV Island Editor or Material Slot Remap.
@@ -103,23 +103,23 @@ BodyPen adds surface painting to your VRChat avatar’s body and clothing. Touch
 • Fixed the Play Mode helper triggering Avatar Optimizer’s unknown-component warning. The helper now lives outside the avatar hierarchy.
 • Fixed hand-protection build failures. Missing hand bones disable self-paint protection with a warning so the avatar can continue building.
 • Fixed palette attachment. The palette respects its Modular Avatar Bone Proxy target, including custom hierarchy paths. Unresolved proxies are handled to avoid the MA-1100 error.</p></article>
-<article id="v1-0-6"><h3>1.0.6 (Nov 7)</h3><p class="text">• Link group: a new option that links two meshes with similar UVs, so drawing is mirrored onto every mesh in the selected group.
+<article id="v1-0-6"><h3>1.0.6 (Nov 7, 2026)</h3><p class="text">• Link group: a new option that links two meshes with similar UVs, so drawing is mirrored onto every mesh in the selected group.
 • Maximum mesh count raised from 16 to 32.
 • Hands no longer paint themselves (option).
 • Reduced the chance of conflicts with other players using this prefab. Friends now use a camera too instead of GrabPass.
 • Improved UV packing and fixed various edge cases. Problem meshes are left out with a message so the avatar build can continue where possible.</p></article>
-<article id="v1-0-5"><h3>1.0.5 (Nov 2)</h3><p class="text">• Linux Unity Editor support (paint UV generation and shaders).
+<article id="v1-0-5"><h3>1.0.5 (Nov 2, 2026)</h3><p class="text">• Linux Unity Editor support (paint UV generation and shaders).
 • Fixed paint landing on masked areas such as eyes on face-tracking avatars.
 • Fixed BodyPen turning itself off on Japanese, Korean and other non-English Windows when the project path contains non-English characters.
 • Fixed avatar upload failing with &quot;script class layout is incompatible&quot; after updating BodyPen.</p></article>
-<article id="v1-0-4"><h3>1.0.4 (Nov 1)</h3><p class="text">• More reliable setup through the prefab: incomplete setups are recovered and local prefab settings are kept.
+<article id="v1-0-4"><h3>1.0.4 (Nov 1, 2026)</h3><p class="text">• More reliable setup through the prefab: incomplete setups are recovered and local prefab settings are kept.
 • Better paint UV atlas packing.</p></article>
-<article id="v1-0-3"><h3>1.0.3 (Oct 31)</h3><p class="text">• Fixed paint filling body parts by itself, seen by other players in some worlds. Capture now runs after world light effects (queue configurable in Advanced).
+<article id="v1-0-3"><h3>1.0.3 (Oct 31, 2026)</h3><p class="text">• Fixed paint filling body parts by itself, seen by other players in some worlds. Capture now runs after world light effects (queue configurable in Advanced).
 • Fixed paint/clears leaking from other BodyPen avatars.
 • Package updates reload the DLLs automatically.</p></article>
-<article id="v1-0-2"><h3>1.0.2 (Oct 31)</h3><p class="text">• Fixed random noise and sudden clears. (problem still exists in this version look for 1.0.3)</p></article>
-<article id="v1-0-1"><h3>1.0.1 (Oct 30)</h3><p class="text">• Menu settings are saved between sessions. If the BodyPen object is off, it starts off.</p></article>
-<article id="v1-0-0"><h3>1.0.0 (Oct 30)</h3><p class="text">• First release.</p></article>
+<article id="v1-0-2"><h3>1.0.2 (Oct 31, 2026)</h3><p class="text">• Fixed random noise and sudden clears. (problem still exists in this version look for 1.0.3)</p></article>
+<article id="v1-0-1"><h3>1.0.1 (Oct 30, 2026)</h3><p class="text">• Menu settings are saved between sessions. If the BodyPen object is off, it starts off.</p></article>
+<article id="v1-0-0"><h3>1.0.0 (Oct 30, 2026)</h3><p class="text">• First release.</p></article>
 </section><section class="card"><h2>Terms and support</h2><p class="text">For the purchaser’s own VRChat avatars. Redistribution, sharing and resale of the tool, installed files, unitypackage or DLLs are prohibited. Third-party avatar, clothing and shader terms also apply.
 
 Contact the shop through BOOTH messages or Discord. Include Unity, SDK and BodyPen versions and a screenshot of the error.</p><p>Discord: <a href="https://discord.gg/wFjynVpjX8">discord.gg/wFjynVpjX8</a></p></section>

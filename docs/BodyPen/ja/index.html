@@ -40,9 +40,9 @@
 <body><header class="bar"><div class="bar-inner"><div class="brand">Nyades - BodyPen</div><nav class="langs"><a href="../en/" lang="en">English</a> <span aria-current="page">日本語</span> <a href="../ko/" lang="ko">한국어</a> <a href="../ru/" lang="ru">Русский</a> </nav><a class="booth" href="https://nyades.booth.pm/items/9030536">BOOTH ↗</a></div></header>
 <main><section class="card"><h1>Nyades - BodyPen</h1><a class="booth large" href="https://nyades.booth.pm/items/9030536">BOOTHで見る ↗</a></section>
 <section class="card" id="changelog"><h2>更新履歴</h2>
-<article id="v1-0-8a"><h3>1.0.8a</h3><p class="text">・「BodyPenを有効化」をオフにすると、パレットが非表示になり、タッチ操作も無効になります。
+<article id="v1-0-8a"><h3>1.0.8a (2026年11月30日)</h3><p class="text">・「BodyPenを有効化」をオフにすると、パレットが非表示になり、タッチ操作も無効になります。
 ・「パレットを非表示」がオンのままBodyPenを再び有効にしても、パレットは非表示のままです。</p></article>
-<article id="v1-0-8"><h3>1.0.8</h3><p class="text">・Unity でのテストを改善。 「Play Modeでテスト」がメッシュ一覧の上に移動し、選択したヒューマノイドアバターの全身が開始直後から画面に収まります。一部のエミュレーターで反応しなかった顔にも、描画・消しゴム・全消去が使えます。マウス描画とマスクは現在のポーズに追従します。Gesture Manager と Av3Emulator に対応し、AvaPo の PhysBone 操作も使えます。描画できない場合はインスペクターに原因と対処方法を表示します。終了するとアバター、カメラ、Play Mode の設定が元に戻ります。
+<article id="v1-0-8"><h3>1.0.8 (2026年11月30日)</h3><p class="text">・Unity でのテストを改善。 「Play Modeでテスト」がメッシュ一覧の上に移動し、選択したヒューマノイドアバターの全身が開始直後から画面に収まります。一部のエミュレーターで反応しなかった顔にも、描画・消しゴム・全消去が使えます。マウス描画とマスクは現在のポーズに追従します。Gesture Manager と Av3Emulator に対応し、AvaPo の PhysBone 操作も使えます。描画できない場合はインスペクターに原因と対処方法を表示します。終了するとアバター、カメラ、Play Mode の設定が元に戻ります。
 ・VRChat での描画を修正。 一部の接触で余計な線が出たり、ペイントが意図せず消えたりする問題を修正しました。
 ・初期ペイントの保存を修正。 メッシュの順番を変えても初期ペイントは正しい面に残ります。完全に消した面を初期ペイントとして保存すると、次回は何も描かれていない状態から始まります。UV の変更後に保存し直す必要があれば案内します。テスト終了後、保存した設定とペイントを一度に元に戻せます。
 ・Hierarchy からメッシュを追加。 メッシュを右クリックして「Nyades → BodyPen → Add Component」を選ぶと既存の設定に追加できます。追加済みの場合は、その行を開きます。UV Island Editor や Material Slot Remap で編集した面にも描画できます。
@@ -62,21 +62,21 @@
 ・Play Mode補助オブジェクトによるAvatar Optimizerの不明なコンポーネント警告を修正。 補助オブジェクトをアバター階層の外に配置するようにしました。
 ・手の保護によるビルド失敗を修正。 手のボーンがない場合は、手への自己描画防止を警告付きで無効にし、アバターのビルドを続行できるようにしました。
 ・パレットの取り付けを修正。 カスタム階層パスを含め、Modular Avatar Bone Proxyで指定した対象にパレットが追従します。対象を解決できないプロキシを処理し、MA-1100エラーを防ぎます。</p></article>
-<article id="v1-0-6"><h3>v1.0.6 (11月7日)</h3><p class="text">・Link groupオプションを追加。UVが似ている2つのメッシュをリンクし、描画結果を選択したグループ内のすべてのメッシュにミラーします。
+<article id="v1-0-6"><h3>v1.0.6 (2026年11月7日)</h3><p class="text">・Link groupオプションを追加。UVが似ている2つのメッシュをリンクし、描画結果を選択したグループ内のすべてのメッシュにミラーします。
 ・メッシュの最大数を16から32に増やしました。
 ・手が自分自身を汚さなくなるオプションを追加しました。
 ・このプレハブを使う他のプレイヤーと競合する可能性を減らしました。フレンドにもGrabPassではなくカメラを使用するようになりました。
 ・UVパッキングを改善し、さまざまな例外的なケースを修正しました。問題のあるメッシュは通知して除外し、可能な限りアバターのビルドを継続します。</p></article>
-<article id="v1-0-5"><h3>v1.0.5 (11月2日)</h3><p class="text">・Linux版Unity Editorに対応しました（ペイントUV生成とシェーダー）。
+<article id="v1-0-5"><h3>v1.0.5 (2026年11月2日)</h3><p class="text">・Linux版Unity Editorに対応しました（ペイントUV生成とシェーダー）。
 ・フェイストラッキング付きアバターなどで、マスクしたはずの目などにペイントが付く問題を修正。
 ・日本語・韓国語などのWindowsで、プロジェクトのパスに英語以外の文字があるとBodyPenが無効になる問題を修正。
 ・BodyPenの更新後、アバターのアップロードが「script class layout is incompatible」で失敗する問題を修正。</p></article>
-<article id="v1-0-4"><h3>v1.0.4 (11月1日)</h3><p class="text">・プレハブ経由のセットアップがより確実になりました。不完全なセットアップを修復し、ローカルのプレハブ設定を保持します。
+<article id="v1-0-4"><h3>v1.0.4 (2026年11月1日)</h3><p class="text">・プレハブ経由のセットアップがより確実になりました。不完全なセットアップを修復し、ローカルのプレハブ設定を保持します。
 ・ペイントUVアトラスの配置を改善。</p></article>
-<article id="v1-0-3"><h3>v1.0.3 (10月31日)</h3><p class="text">・一部のワールドで勝手に体が塗られる問題を修正。BodyPen Captureはワールドのライツエフェクトの後に実行されるようになりました（キューはAdvancedで設定可能）。
+<article id="v1-0-3"><h3>v1.0.3 (2026年10月31日)</h3><p class="text">・一部のワールドで勝手に体が塗られる問題を修正。BodyPen Captureはワールドのライツエフェクトの後に実行されるようになりました（キューはAdvancedで設定可能）。
 ・他のBodyPenアバターからのペイント/クリアの漏れを修正。
 ・パッケージ更新時にコンポーネントが自動でリロードされます。（今回を限りインポート後のUnity再起動は不要）</p></article>
-<article id="v1-0-2"><h3>v1.0.2 (10月31日)</h3><p class="text">・ランダムなノイズ描画と突然のクリアを修正。（このバージョンでも問題が残る場合は1.0.3を参照）</p></article>
-<article id="v1-0-1"><h3>v1.0.1 (10月30日)</h3><p class="text">・メニュー設定がセッション間で保存されます。オブジェクトがオフならオフで開始。</p></article>
-<article id="v1-0-0"><h3>v1.0.0 (10月30日)</h3><p class="text">・初回リリース。</p></article>
+<article id="v1-0-2"><h3>v1.0.2 (2026年10月31日)</h3><p class="text">・ランダムなノイズ描画と突然のクリアを修正。（このバージョンでも問題が残る場合は1.0.3を参照）</p></article>
+<article id="v1-0-1"><h3>v1.0.1 (2026年10月30日)</h3><p class="text">・メニュー設定がセッション間で保存されます。オブジェクトがオフならオフで開始。</p></article>
+<article id="v1-0-0"><h3>v1.0.0 (2026年10月30日)</h3><p class="text">・初回リリース。</p></article>
 </section></main></body></html>
