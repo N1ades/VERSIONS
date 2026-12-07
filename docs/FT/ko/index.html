@@ -144,8 +144,9 @@ Nyades FT는 Windows PC에 연결된 웹캠으로 얼굴 움직임을 읽고, OS
 ・Unity (Windows 및 Linux x64, ZIP) — Nyades-FT-Unity-V6.2.10-Free.zip</p></section>
 
 <section class="card"><h2>업데이트 내역</h2><p class="text">■ V6.3 (Windows / Linux) 2026/12/07
-・데스크톱 인터페이스를 네이티브 앱으로 완전히 재구축했습니다 (Windows의 WebView2 및 Linux의 WebKitGTK 4.1 불필요): 메모리 사용량이 크게 줄고 시작이 빨라졌으며, Windows와 Linux 모두에서 15개 언어를 지원합니다.
-・트래킹, OSC 출력, 가상 카메라 마스크, 유휴 상태의 화면 렌더링 전반에서 CPU 및 메모리 부하를 줄였습니다.
+・데스크톱 인터페이스를 네이티브 앱으로 완전히 재구축했습니다 (Windows의 WebView2 및 Linux의 WebKitGTK 4.1 불필요): 브라우저 엔진 대기 없이 약 0.3초 만에 실행되며, Linux AppImage 크기가 2배 이상 줄었습니다 (160 MB → 72 MB).
+・활성 트래킹 기준 메모리 및 CPU 사용량 대폭 절감: 전체 RAM 약 614 MB → 약 129 MB (4.7배 감소, UI 단독 527 MB → 35 MB로 15배 감소), 전체 CPU 부하 약 2.5배 감소 (UI CPU 약 6.4배 감소), 프로세스 9개 → 3개 (스레드 325개 → 103개).
+・트래킹, OSC 출력, 가상 카메라 마스크, 유휴 상태의 화면 렌더링 전반에서 CPU 및 메모리 부하를 추가로 줄였습니다.
 ・「아바타 FT 상태」 설정(자동 / 켜기만 / 끄기)을 추가해 VRChat 아바타의 페이스 트래킹 토글을 자동 또는 수동으로 관리할 수 있습니다.
 ・VRChat 라디얼 메뉴에서 수동으로 변경한 토글(눈 트래킹, 입술 트래킹, 비젬 등)을 월드 이동, 아바타 재로드, 앱 재시작 후에도 존중하고 유지합니다.
 ・Linux(Proton) 환경에서 V6.2.7 이후 트래킹은 작동하지만 OSC 데이터가 VRChat으로 전달되지 않던 문제를 수정했습니다 (기본 포트 mDNS OSCQuery 검색 및 VRChat.exe의 /proc 소켓 직접 감지 추가).
