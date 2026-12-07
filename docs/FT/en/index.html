@@ -148,6 +148,7 @@ To also move your head, upper body and hands, set up one of these. The virtual c
 ・Lower CPU and memory overhead across tracking, OSC output, virtual camera masking, and idle UI rendering.
 ・Added the "Avatar FT state" setting (Auto / Enable only / Off) to manage VRChat avatar face-tracking toggles automatically or manually.
 ・Manual toggles changed in VRChat's radial menu (eye tracking, lip tracking, visemes, etc.) are now remembered and respected across world changes, avatar reloads, and app restarts.
+・Fixed an issue on Linux (Proton) introduced in V6.2.7 where face tracking ran locally but OSC data did not reach VRChat (added mDNS OSCQuery discovery on the default port and direct /proc socket detection for VRChat.exe).
 
 ■ Nyades FT for Unity V6.2.10 (Windows / Linux)
 ・Separate Unity editor package for Windows and Linux. Free and Full share the same tracking features, with support for legacy Animator avatars and native face tracking.

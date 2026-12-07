@@ -148,6 +148,7 @@ Nyades FT는 Windows PC에 연결된 웹캠으로 얼굴 움직임을 읽고, OS
 ・트래킹, OSC 출력, 가상 카메라 마스크, 유휴 상태의 화면 렌더링 전반에서 CPU 및 메모리 부하를 줄였습니다.
 ・「아바타 FT 상태」 설정(자동 / 켜기만 / 끄기)을 추가해 VRChat 아바타의 페이스 트래킹 토글을 자동 또는 수동으로 관리할 수 있습니다.
 ・VRChat 라디얼 메뉴에서 수동으로 변경한 토글(눈 트래킹, 입술 트래킹, 비젬 등)을 월드 이동, 아바타 재로드, 앱 재시작 후에도 존중하고 유지합니다.
+・Linux(Proton) 환경에서 V6.2.7 이후 트래킹은 작동하지만 OSC 데이터가 VRChat으로 전달되지 않던 문제를 수정했습니다 (기본 포트 mDNS OSCQuery 검색 및 VRChat.exe의 /proc 소켓 직접 감지 추가).
 
 ■ Nyades FT for Unity V6.2.10 (Windows / Linux)
 ・Windows와 Linux용 Unity 에디터 패키지를 별도로 제공합니다. Free와 Full 모두 기존 Animator 아바타와 네이티브 페이스 트래킹을 지원합니다.
