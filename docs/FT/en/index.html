@@ -144,12 +144,12 @@ To also move your head, upper body and hands, set up one of these. The virtual c
 ・Unity (Windows and Linux x64, ZIP) — Nyades-FT-Unity-V6.2.10-Free.zip</p></section>
 
 <section class="card"><h2>Changelog</h2><p class="text">■ V6.3 (Windows / Linux) 2026/12/07
-・Rebuilt the desktop interface as a native app (no WebView2 on Windows or WebKitGTK 4.1 on Linux): ready in ~0.3 s with no browser startup wait, and the Linux AppImage is over 2× smaller (72 MB instead of 160 MB).
-・Major memory and CPU savings in benchmarks during active tracking: ~129 MB total RAM instead of ~614 MB (4.7× less; UI alone dropped from 527 MB to 35 MB, 15× less), ~2.5× lower total CPU (UI CPU ~6.4× lower), and 3 processes instead of 9 (103 threads instead of 325).
-・Further reduced CPU and memory overhead across tracking, OSC output, virtual camera masking, and idle UI rendering.
-・Added the "Avatar FT state" setting (Auto / Enable only / Off) to manage VRChat avatar face-tracking toggles automatically or manually.
-・Manual toggles changed in VRChat's radial menu (eye tracking, lip tracking, visemes, etc.) are now remembered and respected across world changes, avatar reloads, and app restarts.
-・Fixed an issue on Linux (Proton) introduced in V6.2.7 where face tracking ran locally but OSC data did not reach VRChat (added mDNS OSCQuery discovery on the default port and direct /proc socket detection for VRChat.exe).
+・New native interface — no WebView2 on Windows or WebKitGTK 4.1 on Linux.
+・4.7× less RAM (~129 MB instead of ~614 MB; UI dropped from 527 MB to 35 MB).
+・2.5× lower CPU usage during tracking (6.4× lower for the UI) and ~0.3 s startup.
+・Linux AppImage is over 2× smaller (72 MB instead of 160 MB).
+・New "Avatar FT state" setting (Auto / Enable only / Off), plus manual VRChat radial-menu toggles (eyes, lips, visemes) are now remembered across world changes and restarts.
+・Fixed Linux (Proton) tracking not sending OSC to VRChat since V6.2.7.
 
 ■ Nyades FT for Unity V6.2.10 (Windows / Linux)
 ・Separate Unity editor package for Windows and Linux. Free and Full share the same tracking features, with support for legacy Animator avatars and native face tracking.
