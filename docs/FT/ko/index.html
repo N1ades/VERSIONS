@@ -3,14 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2H9EZK17E5"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-2H9EZK17E5');
-</script>
 <title>Nyades FT — VRChat용 데스크톱 페이스 트래킹</title>
 <meta name="description" content="Nyades FT: 일반 웹캠으로 VRChat 페이스 트래킹.">
 <link rel="alternate" hreflang="ja" href="https://nyades.booth.pm/items/8922059">
@@ -50,12 +42,12 @@
 <header class="bar"><div class="bar-inner">
   <div class="brand">Nyades FT</div>
   <nav class="langs" aria-label="Language">
-    <a href="https://nyades.booth.pm/items/8922059?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=asset_translations&amp;utm_content=nyades-ft-ko" lang="ja">日本語</a>
+    <a href="https://nyades.booth.pm/items/8922059" lang="ja">日本語</a>
     <a href="../en/" lang="en">English</a>
     <a href="../ru/" lang="ru">Русский</a>
     <span aria-current="page">한국어</span>
   </nav>
-  <a class="booth" href="https://nyades.booth.pm/items/8922059?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=asset_translations&amp;utm_content=nyades-ft-ko">BOOTH에서 열기 ↗</a>
+  <a class="booth" href="https://nyades.booth.pm/items/8922059">BOOTH에서 열기 ↗</a>
 </div></header>
 
 <main class="wrap">
@@ -64,7 +56,7 @@
 <h1>Nyades FT — VRChat용 데스크톱 페이스 트래킹</h1>
 <div class="hero-actions">
   <span class="price">¥ 980</span>
-  <a class="booth large" href="https://nyades.booth.pm/items/8922059?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=asset_translations&amp;utm_content=nyades-ft-ko">BOOTH에서 열기 ↗</a>
+  <a class="booth large" href="https://nyades.booth.pm/items/8922059">BOOTH에서 열기 ↗</a>
 </div>
 </section>
 
@@ -73,14 +65,14 @@
 
 Nyades FT는 Windows PC에 연결된 웹캠으로 얼굴 움직임을 읽고, OSC를 통해 표정 파라미터를 VRChat에 직접 전송합니다. VRCFT 형식의 파라미터를 따르므로 페이스 트래킹이 설정된 아바타에서 바로 사용할 수 있습니다. VRCFaceTracking을 실행할 필요가 없습니다.
 
-지원 플랫폼: Windows 10 / 11 (x64), Linux (x86_64 AppImage, WebKitGTK 4.1 필요)
+지원 플랫폼: Windows 10 / 11 (x64), Linux (x86_64 AppImage)
 
 ▍무료 체험판과 정식 버전
 ・무료 체험판: 구매 전에 카메라, PC, 아바타 환경에서 페이스 트래킹을 확인해 보세요.
 ・정식 버전: 인터페이스 색상 설정과 미리보기의 고양이 귀를 제공하며 개발을 후원합니다.
 
 ▍주요 기능
-✔ Windows 인터페이스 15개 언어 지원: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe, Polski.
+✔ 15개 언어 인터페이스 지원: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe, Polski.
 ✔ 표정뿐 아니라 시선과 혀도 트래킹
 ✔ Windows에서 GPU 가속 (카메라·얼굴·혀 처리마다 Auto, CPU, GPU 선택)
 ✔ 캘리브레이션으로 어떤 얼굴에서도 완벽한 표정 캡처. 자동·수동 모드, 파라미터별 여러 캡처 모드, 스무딩과 대칭, 그리고 고급 사용자를 위한 노드 방식 Expression Mapping 에디터.
@@ -151,7 +143,13 @@ Nyades FT는 Windows PC에 연결된 웹캠으로 얼굴 움직임을 읽고, OS
 ・Linux (ZIP): Nyades.FT.Linux.x86_64.AppImage
 ・Unity (Windows 및 Linux x64, ZIP) — Nyades-FT-Unity-V6.2.10-Free.zip</p></section>
 
-<section class="card"><h2>업데이트 내역</h2><p class="text">■ Nyades FT for Unity V6.2.10 (Windows / Linux)
+<section class="card"><h2>업데이트 내역</h2><p class="text">■ V6.3 (Windows / Linux) 2026/12/07
+・데스크톱 인터페이스를 네이티브 Rust로 완전히 재구축했습니다 (Windows의 WebView2 및 Linux의 WebKitGTK 4.1 불필요): 메모리 사용량이 크게 줄고 시작이 빨라졌으며, Windows와 Linux 모두에서 15개 언어를 지원합니다.
+・트래킹, OSC 출력, 가상 카메라 마스크, 유휴 상태의 화면 렌더링 전반에서 CPU 및 메모리 부하를 줄였습니다.
+・「아바타 FT 상태」 설정(자동 / 켜기만 / 끄기)을 추가해 VRChat 아바타의 페이스 트래킹 토글을 자동 또는 수동으로 관리할 수 있습니다.
+・VRChat 라디얼 메뉴에서 수동으로 변경한 토글(눈 트래킹, 입술 트래킹, 비젬 등)을 월드 이동, 아바타 재로드, 앱 재시작 후에도 존중하고 유지합니다.
+
+■ Nyades FT for Unity V6.2.10 (Windows / Linux)
 ・Windows와 Linux용 Unity 에디터 패키지를 별도로 제공합니다. Free와 Full 모두 기존 Animator 아바타와 네이티브 페이스 트래킹을 지원합니다.
 
 ■ V6.2.10 (Linux)
@@ -257,7 +255,7 @@ Celaline for testing and feedback &lt;3
 
 <section class="card back">
 <p>구매, 다운로드, 일본어 페이지는 BOOTH에 있습니다.</p>
-<a class="booth large" href="https://nyades.booth.pm/items/8922059?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=asset_translations&amp;utm_content=nyades-ft-ko">BOOTH로 돌아가기 ↗</a>
+<a class="booth large" href="https://nyades.booth.pm/items/8922059">BOOTH로 돌아가기 ↗</a>
 </section>
 
 </main>
