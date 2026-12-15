@@ -75,7 +75,28 @@
 • Of the 12 grab regions, enable only those covered by the fabric.
 • Use Performance → Measure to compare your avatar’s PC performance ratings with and without the effect.</p></section>
 <section class="card"><h2>Changelog</h2>
-<p class="text">1.0.2 (Nov 30, 2026)
+<p class="text">1.0.3 (Dec 15, 2026)
+• Much faster GPU rendering: idle frames run 6.8–7.5× faster, active pulls run 2.8× faster, and active tears run 2.2–2.9× faster. Full-body rigs use up to 45% fewer Animator transitions, and CPU bake times dropped by up to 48%.
+• 3D garment details such as bows, corset laces, ribbons, straps and buckles now pull cleanly with the fabric instead of inflating or blocking themselves.
+• Added Pull Tessellation (Auto, On, Off) under Advanced to smooth pulled silhouettes on the GPU without adding polygons to the avatar. Auto enables it on overlays and light in-place meshes up to 12,000 triangles.
+• Improved sheer fabric look and pull shape with a curved silhouette, darker pinch rim shading, radial tension wrinkles, rounded fingertip pull, and smoother wrap on thin limbs. Default Fabric Radius is now 40 cm and Maximum Pull is 5 cm.
+• Fixed broken inverted-hull outlines on pulled and torn opaque or cutout lilToon and Poiyomi garments.
+• Double-walled cuffs, inner linings and closed garment ends now pull together cleanly instead of separating or folding.
+• Added Protect Garment Edges under Tear Protection to keep tears and ladders from cutting through open cuffs and waistbands while still letting the edge stretch.
+• Added Use Body Skin Collider under Advanced so fabric pulled past open hems or cutouts glides over the avatar's body mesh instead of flat edge caps.
+• Fixed grabs pulling along the wrong axis on non-Y-primary armatures.
+• Added support for Poiyomi Toon 9.1.30 and fixed a Poiyomi 10 shader compilation issue.
+• Fixed lilToon Transparent tear ladders disappearing when using Replace AlphaMask mode or a high Cutoff.
+• Added compatibility with Nyades Dissolve Toggle (lilToon and Poiyomi) and Nyades BodyPen so painted ink follows pulled and torn fabric.
+• Automatically trims unused lilToon texture bindings when needed to prevent &quot;DX11: Texture index out of range&quot; errors.
+• Desktop Stocking Pull setups are now skipped cleanly during Android/Quest builds.
+• Updated the Meshes list with drag-and-drop cards, Scene View hover highlighting and an eyedropper picker.
+• Added multiple Starting Tears, right-click reset on every Inspector field and section, and improved Play Mode preview tracking and revert.
+• Shows a localized setup popup on import if VRChat SDK, NDMF or Modular Avatar is missing.
+• Split Lock Support into Runtime and Editor DLLs and added first-import migration for v1.0.2 setups and shell materials.
+• Fixed Unity 2022.3 build and Play Mode crashes on non-persistent editor textures and Dissolve Toggle shaders, and shortened generated shader filenames to prevent Windows path-length build failures.
+
+1.0.2 (Nov 30, 2026)
 • Tears are saved when you leave a world or switch avatars. When you return to that avatar, you and other players can see them again.
 • Fixed flicker around saved tears.
 • Fixed frozen MMD facial expressions on avatars whose FX uses Write Defaults On.
