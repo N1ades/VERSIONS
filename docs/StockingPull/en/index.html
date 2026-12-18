@@ -75,7 +75,13 @@
 • Of the 12 grab regions, enable only those covered by the fabric.
 • Use Performance → Measure to compare your avatar’s PC performance ratings with and without the effect.</p></section>
 <section class="card"><h2>Changelog</h2>
-<p class="text">1.0.4 (Dec 18, 2026)
+<p class="text">1.0.5 (Dec 18, 2026)
+• Fixed scaled avatars (such as tall or chibi avatar roots) so live grab latching, tear growth thresholds, starting tears, tear sizes, grab pull distances, pull shading/sheen, crease support, curvature, and tessellation stay proportional to avatar scale.
+• Fixed meshes with tiled, UDIM, or negative UV coordinates and active Edit-Mode BlendShapes so grab surfaces, rest maps, masks, and Play Mode picking match the actual avatar mesh.
+• Fixed sheared contact gates under rotated non-uniformly scaled bones by automatically switching those gates to active locked VRC Parent Constraints.
+• Fixed shell normal handling for non-unit or zero-length vertex normals, scale-aware Tear Protection seam welding, and fine-triangle slope baking on 100×/0.01× meshes.
+
+1.0.4 (Dec 18, 2026)
 • Fixed oversized contact capsules, broken Preview Contact outlines, and misplaced ankle tears on avatars with non-unit armature or bone scales (such as Blender/Maya cm FBX exports at 100× or 0.01×), detached mesh scales, or scaled avatar roots.
 • Improved grab detection on thin or adjacent limbs by normalizing tip-latch thresholds to each limb's radius and prioritizing covered fabric regions.
 • Improved compatibility with custom lilToon and Poiyomi shader extensions (chaining custom shader hooks, supporting forked forward passes and locked Poiyomi shaders, and preserving upper UV channels during Pull Tessellation).
