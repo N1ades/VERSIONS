@@ -75,7 +75,12 @@
 • Of the 12 grab regions, enable only those covered by the fabric.
 • Use Performance → Measure to compare your avatar’s PC performance ratings with and without the effect.</p></section>
 <section class="card"><h2>Changelog</h2>
-<p class="text">1.0.3 (Dec 15, 2026)
+<p class="text">1.0.4 (Dec 18, 2026)
+• Fixed oversized contact capsules, broken Preview Contact outlines, and misplaced ankle tears on avatars with non-unit armature or bone scales (such as Blender/Maya cm FBX exports at 100× or 0.01×), detached mesh scales, or scaled avatar roots.
+• Improved grab detection on thin or adjacent limbs by normalizing tip-latch thresholds to each limb's radius and prioritizing covered fabric regions.
+• Improved compatibility with custom lilToon and Poiyomi shader extensions (chaining custom shader hooks, supporting forked forward passes and locked Poiyomi shaders, and preserving upper UV channels during Pull Tessellation).
+
+1.0.3 (Dec 15, 2026)
 Improvements:
 • Improved fabric look and pull shape with a curved silhouette, darker pinch rim shading, radial tension wrinkles, rounded fingertip pull, and smoother wrap on thin limbs. Default Fabric Radius is now 40 cm and Maximum Pull is 5 cm.
 • Added Pull Tessellation under Advanced to subdivide silhouette geometry on the GPU without adding polygons to the avatar. Auto enables it for low-poly meshes.
