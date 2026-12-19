@@ -75,7 +75,20 @@
 • Of the 12 grab regions, enable only those covered by the fabric.
 • Use Performance → Measure to compare your avatar’s PC performance ratings with and without the effect.</p></section>
 <section class="card"><h2>Changelog</h2>
-<p class="text">1.0.5 (Dec 18, 2026)
+<p class="text">1.0.6 (Dec 19, 2026)
+Improvements:
+• Improved grabbing for other players so nearby sleeves, cuffs, or other PhysBones no longer steal grabs on legs and arms.
+• Improved grab responsiveness for other players, making quick VR grabs catch the fabric more reliably.
+• Expanded hand and finger contact support so friends using avatars with side-specific hand contacts can grab and tear stockings reliably.
+• Added local build diagnostic logs for support, with Write Build Logs and Open Logs controls under Advanced.
+Performance:
+• Play Mode Preview now pauses hidden scene cameras behind the preview camera to avoid double rendering and improve preview FPS.
+Fixes:
+• Fixed Play Mode Preview grabbing the opposite leg when Gesture Manager's Clickable Contacts option is enabled.
+• Fixed the Play Mode Preview window disappearing or opening off-screen on startup, and added a button to reopen it anytime.
+• Fixed jumpy drag tracking in Play Mode Preview before a grab finishes latching.
+
+1.0.5 (Dec 18, 2026)
 • Fixed scaled avatars (such as tall or chibi avatar roots) so live grab latching, tear growth thresholds, starting tears, tear sizes, grab pull distances, pull shading/sheen, crease support, curvature, and tessellation stay proportional to avatar scale.
 • Fixed meshes with tiled, UDIM, or negative UV coordinates and active Edit-Mode BlendShapes so grab surfaces, rest maps, masks, and Play Mode picking match the actual avatar mesh.
 • Fixed sheared contact gates under rotated non-uniformly scaled bones by automatically switching those gates to active locked VRC Parent Constraints.
