@@ -1,3 +1,3 @@
-V6.3-beta.1
-https://github.com/N1ades/VERSIONS/releases/download/FT-V6.3-beta.1/Nyades.FT.exe
-491db61bf6854eb565494729ac9475645a68aa83be85dbeaf16226df123dac42
+V6.4-beta.1
+https://github.com/N1ades/VERSIONS/releases/download/FT-V6.4-beta.1/Nyades.FT.exe
+fe67f9c1fd87a551e133837a4b702786eeff4c83b0b7eda73614c14e6250efe2
