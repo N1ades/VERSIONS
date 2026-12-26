@@ -1,3 +1,3 @@
-V6.4.1
-https://github.com/N1ades/VERSIONS/releases/download/FT-Linux-V6.4.1/Nyades.FT.Linux.x86_64.AppImage
-2b46ca69e76e7fc9d999b7b69ba9f67506cfd8de9b08c7f04931fd61f9c7e332
+V6.4.2
+https://github.com/N1ades/VERSIONS/releases/download/FT-Linux-V6.4.2/Nyades.FT.Linux.x86_64.AppImage
+79ba08b5c3493a198a2ca92b56d7d4cf758ac862f77b4e48381af160ea5189c8
