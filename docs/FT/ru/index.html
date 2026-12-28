@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nyades FT — трекинг лица для VRChat</title>
-<meta name="description" content="Nyades FT: трекинг лица для VRChat с обычной веб-камерой.">
+<title>Nyades FT — трекинг лица для VRChat и VTube Studio (Live2D)</title>
+<meta name="description" content="Nyades FT: трекинг лица с обычной веб-камеры для VRChat и VTube Studio (Live2D) — взгляд, язык, щёки, ARKit/VBridger и поворот головы.">
 <link rel="alternate" hreflang="ja" href="https://nyades.booth.pm/items/8922059">
 <style>
   :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #757575; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; }
@@ -53,7 +53,7 @@
 <main class="wrap">
 
 <section class="card">
-<h1>Nyades FT — трекинг лица для VRChat</h1>
+<h1>Nyades FT — трекинг лица для VRChat и VTube Studio (Live2D)</h1>
 <div class="hero-actions">
   <span class="price">¥ 980</span>
   <a class="booth large" href="https://nyades.booth.pm/items/8922059">Открыть на BOOTH ↗</a>
@@ -61,40 +61,61 @@
 </section>
 
 <section class="card"><p class="text">▍Что такое Nyades FT
-Ваша мимика в VRChat — с одной веб-камерой.
+Ваша мимика в VRChat и VTube Studio (Live2D) — с одной веб-камерой.
 
-Nyades FT считывает лицо с веб-камеры, подключённой к ПК на Windows, и отправляет параметры выражений прямо в VRChat по OSC. Приложение использует параметры в формате VRCFT, поэтому сразу работает с аватарами, уже настроенными под трекинг лица. Запускать VRCFaceTracking не нужно.
+Nyades FT считывает лицо с веб-камеры, подключённой к вашему ПК, и отправляет трекинг напрямую в VRChat по OSC и в Live2D-модели VTube Studio через Plugin API. Приложение поддерживает параметры VRCFT и VRChat Native Face Tracking (запускать VRCFaceTracking не нужно), а в VTube Studio передаёт движения головы и расширенные параметры ARKit, VBridger, языка и щёк без iPhone.
 
 Платформы: Windows 10 / 11 (x64), Linux (x86_64 AppImage)
 
 ▍Бесплатная пробная и полная версия
-・Пробная версия: проверьте трекинг лица со своей камерой, ПК и аватаром перед покупкой.
-・Полная версия: настройка цветов интерфейса и кошачьи ушки в превью, а также поддержка разработки.
+・Пробная версия: проверьте трекинг лица со своей камерой, ПК, аватаром VRChat или Live2D-моделью VTube Studio перед покупкой.
+・Полная версия: настройка цветовых схем интерфейса и кошачьи ушки в превью, а также поддержка разработки.
 
 ▍Возможности
+✔ Работает и с VRChat (VRCFT и Native Face Tracking), и с VTube Studio (Live2D) с одной веб-камеры
+✔ Поддержка VTube Studio (Live2D): трекинг положения головы, расширенные параметры ARKit, VBridger, языка и щёк, пользовательские параметры и синхронное зеркалирование
+✔ Отслеживает не только мимику, но и взгляд, язык и независимые движения левой и правой щеки (надувание и втягивание)
 ✔ Интерфейс на 15 языках: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe и Polski.
-✔ Отслеживает не только мимику, но и взгляд и язык
-✔ Ускорение на GPU в Windows (Auto, CPU или GPU отдельно для камеры, лица и языка)
-✔ Калибровка позволяет добиться идеального захвата выражений для любого лица. Автоматический и ручной режимы, несколько режимов захвата для каждого параметра, сглаживание и симметрия, а для самых продвинутых — нодовый редактор Expression Mapping.
-✔ Поддержка Native Face Tracking в VRChat Open Beta
-✔ Видео обрабатывается на вашем ПК и никуда не загружается
-✔ Настройка цветов интерфейса (в полной версии: 6 пресетов и палитра). Бонусом в превью можно включить кошачьи ушки. Оба влияют только на вид Nyades FT и никак не меняют ваш аватар в VRChat.</p></section>
+✔ Ускорение на GPU в Windows (Авто, CPU или GPU отдельно для камеры, MediaPipe, языка и щёк с автоматическим переключением при нагрузке)
+✔ Гибкая калибровка под любое лицо (авто и ручной режимы, сглаживание, симметрия, пресеты «Настройки для аватара») + нодовый редактор маппинга для VRChat и VTube Studio
+✔ Видео обрабатывается локально на вашем ПК и никуда не загружается
+✔ Настройка цветовых схем интерфейса (в полной версии: 6 классических тем, 12 палитр × 9 стилей раскладки, выбор своих цветов и светлый режим превью), а бонусом — кошачьи ушки в превью. Оба влияют только на вид Nyades FT и не меняют ваш аватар.</p></section>
 
 <section class="card"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/N4pnXbEGkWM" title="Видео 1" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
 <section class="card"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dPefojhnw6M" title="Видео 2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
 
 <section class="card"><h2>Как начать</h2><p class="text">▍Что понадобится
 ・Веб-камера
-・Аватар с поддержкой VRCFT (Unified Expressions) или Native Face Tracking в VRChat (Nyades FT не настраивает аватар)
+・Одно из следующего (Nyades FT не настраивает сам аватар или модель):
+　・VRChat: аватар с поддержкой VRCFT (Unified Expressions) или VRChat Native Face Tracking
+　・VTube Studio: Live2D-модель
 
-▍Первые шаги
+▍Первые шаги (VRChat)
 ① Скачайте ZIP и распакуйте его.
-② Запустите распакованный exe.
+② Запустите распакованный exe (на Linux сделайте AppImage исполняемым и запустите).
 ③ Выберите камеру так, чтобы лицо было в кадре.
 ④ Включите OSC в VRChat и выберите совместимый аватар.
-⑤ Посмотрите прямо, расслабьте лицо и нажмите «Capture neutral». Затем выровняйте взгляд кнопкой «Center gaze». При необходимости подстройте параметры выражений вручную.
+⑤ Посмотрите прямо, расслабьте лицо и нажмите «Запомнить нейтральное лицо». Затем выровняйте взгляд кнопкой «Центрировать взгляд». При необходимости подстройте параметры выражений вручную.
 
-※ Обновления устанавливаются прямо из приложения (шестерёнка → Updates).
+※ Обновления устанавливаются прямо из приложения (шестерёнка → «Обновления»).
+
+▍Использование с VTube Studio (Live2D)
+Управляйте мимикой, взглядом, языком, щеками и поворотами головы Live2D-модели с обычной веб-камеры — без iPhone и VBridger.
+✓ Автоматически создаёт и отправляет расширенные параметры ARKit, VBridger, языка и независимых щёк вместе со стандартным трекингом Live2D
+✓ Поддерживает свои параметры Live2D в нодовом редакторе «Маппинг VTube Studio ↗» («+ Свой параметр»)
+
+① VTube Studio
+　└ Откройте «Настройки» › «Start API (Allow Plugins)» (порт по умолчанию: 8001)
+　└ Отключите встроенную веб-камеру в VTube Studio, чтобы моделью управлял Nyades FT
+② Nyades FT
+　└ Нажмите «VTube Studio» на главной панели, чтобы включить подключение
+　└ Нажмите «Разрешить» во всплывающем окне VTube Studio
+③ Подстройка (при необходимости)
+　└ Нажмите «?» рядом с «VTube Studio», чтобы открыть панель настроек
+　└ Посмотрите прямо и нажмите «Центрировать голову» (или «Запомнить нейтральное лицо»), чтобы задать центр головы
+　└ При необходимости настройте «Отзеркалить отслеживание», «Расширенные параметры» или «Порт API»
+
+※ Кнопку «VTube Studio» можно скрыть или вернуть в «Настройки» («Показывать Live2D (VTube Studio)»).
 
 ▍Вместе с трекингом тела по камере в VRChat
 Чтобы двигались ещё голова, корпус и руки, настройте один из вариантов. Рекомендуем виртуальную камеру (вариант 1):

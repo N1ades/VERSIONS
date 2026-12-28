@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nyades FT — Desktop Face Tracking for VRChat</title>
-<meta name="description" content="Nyades FT: desktop face tracking for VRChat with a regular webcam.">
+<title>Nyades FT — Desktop Face Tracking for VRChat &amp; VTube Studio (Live2D)</title>
+<meta name="description" content="Nyades FT: desktop webcam face tracking for VRChat and VTube Studio (Live2D) with gaze, tongue, cheeks, ARKit/VBridger parameters and head pose.">
 <link rel="alternate" hreflang="ja" href="https://nyades.booth.pm/items/8922059">
 <style>
   :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #757575; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; }
@@ -53,7 +53,7 @@
 <main class="wrap">
 
 <section class="card">
-<h1>Nyades FT — Desktop Face Tracking for VRChat</h1>
+<h1>Nyades FT — Desktop Face Tracking for VRChat &amp; VTube Studio (Live2D)</h1>
 <div class="hero-actions">
   <span class="price">¥ 980</span>
   <a class="booth large" href="https://nyades.booth.pm/items/8922059">Open on BOOTH ↗</a>
@@ -61,40 +61,61 @@
 </section>
 
 <section class="card"><p class="text">▍What is Nyades FT
-Your facial expressions in VRChat, with just a webcam.
+Your facial expressions in VRChat and VTube Studio (Live2D), with just a webcam.
 
-Nyades FT reads your face from a webcam connected to your Windows PC and sends expression parameters directly to VRChat over OSC. It follows VRCFT parameter conventions, so it works right away with avatars already set up for face tracking. VRCFaceTracking does not need to run.
+Nyades FT reads your face from a webcam connected to your PC and sends tracking directly to VRChat over OSC and to Live2D avatars in VTube Studio via its Plugin API. It follows VRCFT and VRChat Native Face Tracking conventions (no VRCFaceTracking required), and drives VTube Studio head pose plus ARKit, VBridger, tongue and cheek parameters without an iPhone.
 
 Platforms: Windows 10 / 11 (x64), Linux (x86_64 AppImage)
 
 ▍Free trial and full version
-・Free trial: try face tracking with your camera, PC and avatar before buying.
-・Full version: interface color customization and cat ears in the preview, while supporting development.
+・Free trial: try face tracking with your camera, PC, VRChat avatar or VTube Studio Live2D model before buying.
+・Full version: interface color themes and cat ears in the preview, while supporting development.
 
 ▍Features
+✔ Works with both VRChat (VRCFT &amp; Native Face Tracking) and VTube Studio (Live2D) from a single webcam
+✔ VTube Studio (Live2D) support: head pose tracking, extended ARKit / VBridger / tongue / cheek parameters, custom parameters and synchronized mirroring
+✔ Tracks eye gaze, tongue and independent left/right cheeks (puff &amp; suck) as well as facial expressions
 ✔ Interface in 15 languages: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe and Polski.
-✔ Tracks eye gaze and tongue as well as facial expressions
-✔ GPU acceleration on Windows (choose Auto, CPU or GPU for camera, face and tongue processing)
-✔ Calibration for perfect expression capture with any face. Automatic and manual modes, multiple capture modes per parameter, smoothing and symmetry, plus an advanced node-based Expression Mapping editor for power users.
-✔ Native Face Tracking support for VRChat Open Beta
-✔ Video is processed on your PC and never uploaded
-✔ Interface color customization (full version: 6 presets, color picker). As a small extra, cat ears can be shown in the preview. Both only change how Nyades FT looks and do not affect your VRChat avatar.</p></section>
+✔ GPU acceleration on Windows (Auto, CPU or GPU independently for Camera, MediaPipe, Tongue and Cheeks, with automatic fallback under load)
+✔ Calibration for natural expressions with any face (auto/manual modes, per-parameter capture modes, smoothing, symmetry, Per Avatar settings presets) plus a node-based mapping editor for both VRChat and VTube Studio
+✔ Video is processed locally on your PC and never uploaded
+✔ Color scheme customization (full version: 6 Classic themes, 12 palettes × 9 layout styles, custom color pickers and light-theme preview) plus optional cat ears in the preview. Both only change how Nyades FT looks and do not affect your avatar.</p></section>
 
 <section class="card"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/N4pnXbEGkWM" title="Video 1" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
 <section class="card"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dPefojhnw6M" title="Video 2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
 
 <section class="card"><h2>Getting started</h2><p class="text">▍What you need
 ・A webcam
-・An avatar that supports VRCFT (Unified Expressions) or VRChat Native Face Tracking (Nyades FT does not set up your avatar)
+・One of the following (Nyades FT does not rig or set up your avatar/model):
+　・VRChat: an avatar supporting VRCFT (Unified Expressions) or VRChat Native Face Tracking
+　・VTube Studio: a Live2D model
 
-▍First steps
+▍First steps (VRChat)
 ① Download the ZIP and extract it.
-② Run the extracted exe.
+② Run the extracted exe (on Linux, make the AppImage executable and launch it).
 ③ Select your camera and keep your face in view.
 ④ Enable OSC in VRChat and select a compatible avatar.
 ⑤ Look straight ahead, relax your face and click "Capture neutral". Then use "Center gaze" to adjust your gaze. Fine-tune expression parameters manually if needed.
 
 ※ Updates are installed from inside the app (gear icon → Updates).
+
+▍Use with VTube Studio (Live2D)
+Drive Live2D expressions, eye gaze, tongue, cheeks and head movement from your webcam — no iPhone or VBridger required.
+✓ Automatically creates and sends extended ARKit, VBridger, tongue and independent cheek parameters alongside standard Live2D tracking
+✓ Supports custom Live2D parameters via the node-based "VTube Studio mapping ↗" editor ("+ Custom parameter")
+
+① VTube Studio
+　└ Open Settings › "Start API (Allow Plugins)" (default port: 8001)
+　└ Turn off VTube Studio's built-in webcam so Nyades FT drives your model
+② Nyades FT
+　└ Click "VTube Studio" on the main panel to enable it
+　└ Click "Allow" in the VTube Studio permission popup
+③ Adjust (optional)
+　└ Click the "?" button next to "VTube Studio" to open its panel
+　└ Look straight ahead and click "Center head" (or "Capture neutral") to set your neutral head pose
+　└ Adjust "Mirror tracking", "Extended parameters" or "API Port" if needed
+
+※ You can show or hide the "VTube Studio" button in Settings ("Show Live2D (VTube Studio)").
 
 ▍Use with VRChat's upper-body camera tracking
 To also move your head, upper body and hands, set up one of these. The virtual camera (Option 1) is recommended:

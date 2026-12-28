@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nyades FT — VRChat용 데스크톱 페이스 트래킹</title>
-<meta name="description" content="Nyades FT: 일반 웹캠으로 VRChat 페이스 트래킹.">
+<title>Nyades FT — VRChat 및 VTube Studio(Live2D)용 데스크톱 페이스 트래킹</title>
+<meta name="description" content="Nyades FT: 일반 웹캠으로 VRChat과 VTube Studio(Live2D) 페이스 트래킹 — 시선, 혀, 볼, ARKit/VBridger 파라미터 및 머리 자세 지원.">
 <link rel="alternate" hreflang="ja" href="https://nyades.booth.pm/items/8922059">
 <style>
   :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #757575; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; }
@@ -53,7 +53,7 @@
 <main class="wrap">
 
 <section class="card">
-<h1>Nyades FT — VRChat용 데스크톱 페이스 트래킹</h1>
+<h1>Nyades FT — VRChat 및 VTube Studio(Live2D)용 데스크톱 페이스 트래킹</h1>
 <div class="hero-actions">
   <span class="price">¥ 980</span>
   <a class="booth large" href="https://nyades.booth.pm/items/8922059">BOOTH에서 열기 ↗</a>
@@ -61,40 +61,61 @@
 </section>
 
 <section class="card"><p class="text">▍Nyades FT란
-웹캠 하나로 VRChat에 당신의 표정을.
+웹캠 하나로 VRChat과 VTube Studio(Live2D) 모두에 당신의 표정을.
 
-Nyades FT는 Windows PC에 연결된 웹캠으로 얼굴 움직임을 읽고, OSC를 통해 표정 파라미터를 VRChat에 직접 전송합니다. VRCFT 형식의 파라미터를 따르므로 페이스 트래킹이 설정된 아바타에서 바로 사용할 수 있습니다. VRCFaceTracking을 실행할 필요가 없습니다.
+Nyades FT는 PC에 연결된 웹캠으로 얼굴 움직임을 읽고, VRChat에는 OSC로, VTube Studio의 Live2D 모델에는 플러그인 API로 직접 전송합니다. VRCFT 및 VRChat Native Face Tracking 규격을 따르므로 VRCFaceTracking을 실행할 필요가 없으며, VTube Studio에서는 iPhone 없이도 머리 움직임과 ARKit·VBridger·혀·볼 확장 파라미터를 웹캠만으로 구동할 수 있습니다.
 
 지원 플랫폼: Windows 10 / 11 (x64), Linux (x86_64 AppImage)
 
 ▍무료 체험판과 정식 버전
-・무료 체험판: 구매 전에 카메라, PC, 아바타 환경에서 페이스 트래킹을 확인해 보세요.
-・정식 버전: 인터페이스 색상 설정과 미리보기의 고양이 귀를 제공하며 개발을 후원합니다.
+・무료 체험판: 구매 전에 카메라, PC, VRChat 아바타 또는 VTube Studio Live2D 모델에서 페이스 트래킹을 확인해 보세요.
+・정식 버전: 인터페이스 색상 테마 커스터마이즈와 미리보기의 고양이 귀를 제공하며 개발을 후원합니다.
 
 ▍주요 기능
+✔ 웹캠 하나로 VRChat(VRCFT / Native Face Tracking)과 VTube Studio(Live2D) 모두 지원
+✔ VTube Studio(Live2D) 지원: 머리 자세 트래킹, ARKit·VBridger·혀·볼 확장 파라미터, 사용자 지정 파라미터 및 좌우 반전 동기화
+✔ 표정뿐 아니라 시선, 혀, 좌우 독립 볼(부풀리기·오므리기) 트래킹
 ✔ 15개 언어 인터페이스 지원: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe, Polski.
-✔ 표정뿐 아니라 시선과 혀도 트래킹
-✔ Windows에서 GPU 가속 (카메라·얼굴·혀 처리마다 Auto, CPU, GPU 선택)
-✔ 캘리브레이션으로 어떤 얼굴에서도 완벽한 표정 캡처. 자동·수동 모드, 파라미터별 여러 캡처 모드, 스무딩과 대칭, 그리고 고급 사용자를 위한 노드 방식 Expression Mapping 에디터.
-✔ VRChat Open Beta의 Native Face Tracking 지원
-✔ 영상은 PC에서 처리되며 업로드되지 않습니다
-✔ 인터페이스 색상 커스터마이즈 (정식 버전: 프리셋 6종, 컬러 피커). 덤으로 미리보기에 고양이 귀도 표시할 수 있습니다. 둘 다 Nyades FT의 외형만 바꾸며 VRChat 아바타에는 영향을 주지 않습니다.</p></section>
+✔ Windows GPU 가속 지원 (카메라·MediaPipe·혀·볼 각각 자동 / CPU / GPU 선택 및 부하 시 자동 전환)
+✔ 어떤 얼굴에서도 자연스럽게 움직이는 캘리브레이션(자동·수동 모드, 파라미터별 캡처 모드, 스무딩, 대칭, 아바타별 설정 프리셋) 및 VRChat·VTube Studio 노드 방식 매핑 에디터
+✔ 영상은 PC 내에서 로컬 처리되며 외부로 업로드되지 않습니다
+✔ 인터페이스 색상 테마 커스터마이즈 (정식 버전: 클래식 테마 6종, 12개 팔레트 × 9개 레이아웃 스타일, 사용자 지정 색상 및 라이트 테마 미리보기) 및 미리보기 고양이 귀. 둘 다 Nyades FT의 외형만 바꾸며 아바타에는 영향을 주지 않습니다.</p></section>
 
 <section class="card"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/N4pnXbEGkWM" title="동영상 1" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
 <section class="card"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dPefojhnw6M" title="동영상 2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
 
 <section class="card"><h2>시작하기</h2><p class="text">▍필요한 것
 ・웹캠
-・VRCFT (Unified Expressions) 또는 VRChat Native Face Tracking을 지원하는 아바타 (Nyades FT는 아바타를 설정하지 않습니다)
+・아래 중 하나 (Nyades FT는 아바타나 모델을 직접 설정하지 않습니다)
+　・VRChat: VRCFT (Unified Expressions) 또는 VRChat Native Face Tracking을 지원하는 아바타
+　・VTube Studio: Live2D 모델
 
-▍처음 사용하기
+▍처음 사용하기 (VRChat)
 ① ZIP을 다운로드하고 압축을 풉니다.
-② 압축을 푼 exe를 실행합니다.
+② 압축을 푼 exe를 실행합니다 (Linux에서는 AppImage에 실행 권한을 주고 실행).
 ③ 카메라를 선택하고 얼굴이 화면에 보이도록 합니다.
 ④ VRChat에서 OSC를 켜고 호환되는 아바타를 선택합니다.
 ⑤ 정면을 보고 얼굴의 힘을 뺀 뒤 「무표정 저장」을 누릅니다. 이어서 「시선 중앙 맞추기」로 시선을 조정합니다. 필요하면 표정 파라미터를 직접 보정하세요.
 
 ※ 업데이트는 앱 안에서 설치할 수 있습니다 (톱니바퀴 → 업데이트).
+
+▍VTube Studio(Live2D)와 함께 사용하기
+iPhone이나 VBridger 없이도 웹캠만으로 Live2D 모델의 표정·시선·혀·볼·머리 움직임을 트래킹할 수 있습니다.
+✓ 기본 Live2D 트래킹과 함께 ARKit, VBridger, 혀, 좌우 독립 볼 확장 파라미터를 자동 생성하여 전송
+✓ 노드 방식 「VTube Studio 매핑 ↗」 에디터에서 「+ 사용자 지정 파라미터」 연결 지원
+
+① VTube Studio
+　└ 「설정」 › 「Start API (Allow Plugins)」를 켭니다 (기본 포트: 8001)
+　└ Nyades FT가 아바타를 제어하도록 VTube Studio의 웹캠을 끕니다
+② Nyades FT
+　└ 메인 화면의 「VTube Studio」 버튼을 눌러 켭니다
+　└ VTube Studio 팝업에서 「허용」을 클릭합니다
+③ 조정 (필요 시)
+　└ 「VTube Studio」 옆의 「?」 버튼을 눌러 설정 패널을 엽니다
+　└ 정면을 보고 「머리 중앙 맞추기」(또는 「무표정 저장」)로 머리 중심을 맞춥니다
+　└ 필요에 따라 「트래킹 좌우 반전」, 「확장 파라미터」, 「API 포트」를 조정합니다
+
+※ 메인 화면의 「VTube Studio」 버튼은 「설정」의 「Live2D 표시 (VTube Studio)」에서 표시하거나 숨길 수 있습니다.
 
 ▍VRChat 상체 카메라 트래킹과 함께 사용하기
 머리·상체·손도 움직이려면 아래 중 하나를 설정하세요. 가상 카메라(방법 1)를 추천합니다:
