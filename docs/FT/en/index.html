@@ -74,7 +74,8 @@ Platforms: Windows 10 / 11 (x64), Linux (x86_64 AppImage)
 ▍Features
 ✔ Works with both VRChat (VRCFT &amp; Native Face Tracking) and VTube Studio (Live2D) from a single webcam
 ✔ VTube Studio (Live2D) support: head pose tracking, extended ARKit / VBridger / tongue / cheek parameters, custom parameters and synchronized mirroring
-✔ Tracks eye gaze, tongue and independent left/right cheeks (puff &amp; suck) as well as facial expressions
+✔ Tracks eye gaze, tongue, independent left/right cheeks (puff &amp; suck), zero-bleed single-eye closure and brow expressions
+✔ Built-in Microphone Visemes: real-time voice-driven mouth shapes so fast speech stays articulated in VRChat and VTube Studio
 ✔ Interface in 15 languages: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe and Polski.
 ✔ GPU acceleration on Windows (Auto, CPU or GPU independently for Camera, MediaPipe, Tongue and Cheeks, with automatic fallback under load)
 ✔ Calibration for natural expressions with any face (auto/manual modes, per-parameter capture modes, smoothing, symmetry, Per Avatar settings presets) plus a node-based mapping editor for both VRChat and VTube Studio
@@ -164,7 +165,14 @@ To also move your head, upper body and hands, set up one of these. The virtual c
 ・Linux (ZIP): Nyades.FT.Linux.x86_64.AppImage
 ・Unity (Windows and Linux x64, ZIP) — Nyades-FT-Unity-V6.2.10-Free.zip</p></section>
 
-<section class="card"><h2>Changelog</h2><p class="text">■ V6.4.2 (Windows / Linux) 2026/12/26
+<section class="card"><h2>Changelog</h2><p class="text">■ V6.5 (Windows / Linux) 2026/12/28
+・New fast tongue, updated cheek, dedicated single-eye closure, and eyebrow-sadness models: cleaner tongue curl and roll, sharper independent cheeks, zero cross-eye bleed on winks with smooth half-closed eyelids, and more expressive brows.
+・Built-in Microphone Visemes: real-time voice-driven mouth shapes (with microphone selector, live voice meter, strength and threshold controls) so fast speech stays articulated in VRChat and VTube Studio.
+・Optional "Help improve tracking" data donation (off by default): opt-in encrypted face-crop uploads with an 18+ consent confirmation and privacy policy link. Never includes full camera frames, room background, microphone audio, or personal IDs.
+・Redesigned 3D schematic tongue preview showing length, direction, curl, and roll, plus right-click "Reset to default" on settings controls.
+・38 stability, tracking, VTube Studio, updater, and UI fixes, plus full 15-language translations for the new controls.
+
+■ V6.4.2 (Windows / Linux) 2026/12/26
 ・Built-in Google GNM tongue and independent cheek tracking, running asynchronously so tracking stays smooth without slowing down the preview.
 ・VTube Studio (Live2D) support with extended &amp; custom parameters, split Live2D parameter tables, head pose tracking, synchronized mirroring, and Capture Neutral head centering.
 ・Per-Avatar Settings switcher to use shared defaults or create, copy, transfer, and delete per-avatar presets.

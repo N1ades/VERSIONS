@@ -74,7 +74,8 @@ Nyades FT는 PC에 연결된 웹캠으로 얼굴 움직임을 읽고, VRChat에�
 ▍주요 기능
 ✔ 웹캠 하나로 VRChat(VRCFT / Native Face Tracking)과 VTube Studio(Live2D) 모두 지원
 ✔ VTube Studio(Live2D) 지원: 머리 자세 트래킹, ARKit·VBridger·혀·볼 확장 파라미터, 사용자 지정 파라미터 및 좌우 반전 동기화
-✔ 표정뿐 아니라 시선, 혀, 좌우 독립 볼(부풀리기·오므리기) 트래킹
+✔ 표정, 시선, 혀, 좌우 독립 볼(부풀리기·오므리기), 양안 간섭 없는 독립 눈 감김 및 눈썹 표정 트래킹
+✔ 마이크 비젬(Microphone Visemes) 내장: 마이크 음성으로 실시간 입 모양을 보정해 VRChat과 VTube Studio에서 빠른 말소리도 또렷하게 표현
 ✔ 15개 언어 인터페이스 지원: English, Español, Português, Français, Deutsch, Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Bahasa Indonesia, Türkçe, Polski.
 ✔ Windows GPU 가속 지원 (카메라·MediaPipe·혀·볼 각각 자동 / CPU / GPU 선택 및 부하 시 자동 전환)
 ✔ 어떤 얼굴에서도 자연스럽게 움직이는 캘리브레이션(자동·수동 모드, 파라미터별 캡처 모드, 스무딩, 대칭, 아바타별 설정 프리셋) 및 VRChat·VTube Studio 노드 방식 매핑 에디터
@@ -164,7 +165,14 @@ iPhone이나 VBridger 없이도 웹캠만으로 Live2D 모델의 표정·시선�
 ・Linux (ZIP): Nyades.FT.Linux.x86_64.AppImage
 ・Unity (Windows 및 Linux x64, ZIP) — Nyades-FT-Unity-V6.2.10-Free.zip</p></section>
 
-<section class="card"><h2>업데이트 내역</h2><p class="text">■ V6.4.2 (Windows / Linux) 2026/12/26
+<section class="card"><h2>업데이트 내역</h2><p class="text">■ V6.5 (Windows / Linux) 2026/12/28
+・새로운 고속 혀 모델, 개선된 볼 모델, 양쪽 눈을 독립적으로 인식하는 눈 감김 모델 및 눈썹 슬픔 모델 탑재: 혀 말기와 올리기가 더 자연스러워지고, 윙크 시 반대쪽 눈 간섭 없이 반쯤 감은 눈꺼풀과 눈썹 표정을 부드럽게 표현합니다.
+・마이크 비젬(Microphone Visemes) 내장: 마이크 음성으로 실시간 입 모양을 생성하여(마이크 선택, 음성 레벨 미터, 강도·임계값 조절 지원) VRChat과 VTube Studio에서 빠른 말소리도 또렷하게 표현합니다.
+・선택형 「트래킹 개선에 참여」 옵션 추가 (기본값 꺼짐): 만 18세 이상 동의 확인 및 개인정보 처리방침 안내와 함께 암호화된 얼굴 크롭만 전송하며, 전체 화면·배경·마이크 음성·개인 ID는 절대 포함되지 않습니다.
+・길이·방향·말림·롤을 입체적으로 보여주는 3D 혀 미리보기 개편 및 설정 항목 우클릭 「기본값으로 재설정」 추가.
+・트래킹, VTube Studio, 업데이터, UI 전반의 버그 38건 수정 및 새 설정의 15개 언어 번역 완료.
+
+■ V6.4.2 (Windows / Linux) 2026/12/26
 ・Google GNM 기반 혀 및 독립 볼 트래킹 모델 내장 — 비동기 파이프라인으로 미리보기와 기본 트래킹을 느리게 만들지 않습니다.
 ・VTube Studio (Live2D) 지원: 확장 및 사용자 지정 파라미터, 분할 Live2D 파라미터 표, 머리 자세 트래킹, 통합 미러링, 무표정 저장 시 머리 중앙 정렬.
 ・아바타별 설정 전환 팝업 추가: 공용 기본값 사용 또는 아바타별 프리셋 생성·복사·이전·삭제.
