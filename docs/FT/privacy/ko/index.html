@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyades FT — 개인정보 처리 및 데이터 이용 방침</title>
+<meta name="description" content="Nyades FT가 웹캠 영상, 마이크 음성, 로컬 설정 및 선택적 공개 키 암호화 트래킹 데이터 기부를 어떻게 처리하는지 안내합니다.">
+<link rel="alternate" hreflang="ja" href="https://n1ades.github.io/VERSIONS/FT/privacy/ja/">
+<link rel="alternate" hreflang="en" href="https://n1ades.github.io/VERSIONS/FT/privacy/en/">
+<link rel="alternate" hreflang="ru" href="https://n1ades.github.io/VERSIONS/FT/privacy/ru/">
+<link rel="alternate" hreflang="ko" href="https://n1ades.github.io/VERSIONS/FT/privacy/ko/">
+<style>
+  :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #666; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; --soft: #f8f9fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16171a; --card: #202227; --text: #e8e8ea; --muted: #9a9ca3; --line: #33353c; --link: #5cb8ff; --soft: #262930; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.75 "Segoe UI", "Hiragino Kaku Gothic ProN", "Malgun Gothic", Meiryo, sans-serif; }
+  .bar { position: sticky; top: 0; z-index: 1; background: color-mix(in srgb, var(--card) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar-inner { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+  .brand { font-weight: 700; font-size: 15px; margin-right: auto; white-space: nowrap; color: var(--text); text-decoration: none; }
+  .langs { display: flex; gap: 2px; font-size: 13px; flex-wrap: wrap; }
+  .langs a, .langs span { padding: 4px 8px; border-radius: 4px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .langs span { color: var(--text); background: var(--bg); font-weight: 600; }
+  .langs a:hover { color: var(--text); }
+  .booth { display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: 13px; padding: 8px 14px; border-radius: 6px; white-space: nowrap; }
+  .booth:hover { background: var(--accent-hover); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  .card { background: var(--card); border-radius: 6px; padding: 24px; margin-bottom: 16px; }
+  h1 { font-size: 22px; line-height: 1.4; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0; }
+  h2 { font-size: 17px; line-height: 1.4; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 14px; line-height: 1.5; margin: 16px 0 6px; }
+  p { margin: 0 0 10px; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+  ul { margin: 6px 0 12px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  .notice { border-left: 3px solid var(--accent); background: var(--soft); padding: 12px 14px; border-radius: 0 4px 4px 0; margin: 12px 0; }
+  code { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 12.5px; background: var(--soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+  a { color: var(--link); }
+  .foot { text-align: center; color: var(--muted); font-size: 13px; }
+  .foot p { margin: 4px 0; }
+  @media (max-width: 560px) { .brand { display: none; } .bar-inner { justify-content: space-between; } .bar .booth { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-inner">
+  <a class="brand" href="../../ko/">Nyades FT</a>
+  <nav class="langs" aria-label="Language">
+    <a href="../ja/" lang="ja">日本語</a>
+    <a href="../en/" lang="en">English</a>
+    <a href="../ru/" lang="ru">Русский</a>
+    <span aria-current="page">한국어</span>
+  </nav>
+  <a class="booth" href="../../ko/">제품 페이지</a>
+</div></header>
+
+<main class="wrap">
+
+<section class="card">
+  <h1>Nyades FT — 개인정보 처리 및 데이터 이용 방침</h1>
+  <p class="meta">시행 및 최종 수정일: 2026-12-28 · 적용 대상: Nyades FT (Windows, Linux, Unity 에디터 패키지)</p>
+</section>
+
+<section class="card">
+<h2>핵심 요약</h2>
+<p>Nyades FT는 사용자 PC 내 로컬 처리를 기본 원칙으로 설계되었습니다.</p>
+<ul>
+  <li><strong>기본값은 100% 로컬 처리:</strong> 웹캠 영상과 선택 기능인 「마이크 비젬」 음성은 사용자 PC 내부에서만 처리됩니다. 기본 설정에서는 영상과 음성이 디스크에 저장되거나 외부로 업로드되지 않습니다.</li>
+  <li><strong>계정 및 광고 추적 없음:</strong> 별도의 로그인이 필요 없으며 광고 SDK나 제3자 추적 도구를 포함하지 않습니다.</li>
+  <li><strong>데이터 기부는 기본 꺼짐(완전 선택):</strong> 사용자가 직접 <strong>설정 → 트래킹 개선에 참여</strong>를 켠 경우에만 트래킹 정확도 향상을 위해 <strong>공개 키로 암호화된 얼굴 크롭 이미지</strong>와 트래킹 메타데이터를 전송합니다.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>1. 로컬 전용 처리 (기본 모드)</h2>
+<p>기본 설정에서 모든 페이스 트래킹 및 음성 비젬 처리는 사용자 PC 안에서만 수행됩니다.</p>
+<ul>
+  <li><strong>웹캠 영상:</strong> 메모리로만 읽어 내장 신경망 모델(CPU: LiteRT / XNNPACK, Windows GPU: ONNX Runtime / DirectML)로 추론합니다. 영상 프레임은 디스크에 기록되거나 네트워크로 전송되지 않습니다.</li>
+  <li><strong>마이크 음성(마이크 비젬, 선택 기능):</strong> 활성화 시 16 kHz 모노 오디오를 RAM에서 실시간 분석해 15개 발화 비젬을 추정합니다. 음성은 절대 저장되거나 외부로 전송되지 않습니다.</li>
+  <li><strong>로컬 출력 전용:</strong> 트래킹 파라미터는 로컬 루프백(<code>127.0.0.1</code>)을 통해서만 VRChat(OSC / UDP) 및 VTube Studio(Plugin API WebSocket)로 전달됩니다.</li>
+  <li><strong>가상 카메라(선택 기능):</strong> 로컬에서 얼굴에 마스크를 적용해 동일 PC의 앱(예: VRChat Selfie Expression)으로만 영상을 출력합니다.</li>
+  <li><strong>로컬 설정 및 로그:</strong> 환경설정, 아바타별 캘리브레이션, 진단 로그는 사용자 기기에만 저장됩니다.
+    <ul>
+      <li>Windows: <code>%APPDATA%\com.user.nyades-vrchat-face-tracking</code> 및 <code>%LOCALAPPDATA%\com.user.nyades-vrchat-face-tracking</code></li>
+      <li>Linux: <code>~/.config/com.user.nyades-vrchat-face-tracking</code>, <code>~/.local/share/com.user.nyades-vrchat-face-tracking</code>, <code>~/.cache/com.user.nyades-vrchat-face-tracking</code></li>
+    </ul>
+    언제든지 <strong>설정 → 모든 앱 데이터 삭제</strong>로 로컬 데이터를 완전히 지울 수 있습니다.
+  </li>
+</ul>
+</section>
+
+<section class="card">
+<h2>2. 일반 네트워크 요청 (생체·얼굴 정보 미포함)</h2>
+<p>데이터 기부가 꺼져 있어도 아래의 제한된 목적에 한해 HTTPS 요청이 발생할 수 있습니다.</p>
+<ul>
+  <li><strong>업데이트 확인:</strong> <code>raw.githubusercontent.com/N1ades/VERSIONS</code>, <code>api.github.com/repos/N1ades/VERSIONS/releases</code> 및 보조 주소 <code>lab.nyades.dev</code>에서 버전 정보를 확인하며, 업데이트 실행 시 <code>github.com/N1ades/VERSIONS/releases</code>에서 설치 파일을 다운로드합니다. 얼굴 데이터나 사용자 식별자는 전송되지 않으며, <strong>설정 → 업데이트 → 꺼짐</strong>으로 자동 확인을 완전히 끌 수 있습니다.</li>
+  <li><strong>OBS 가상 카메라 단독 설치(Windows, 선택):</strong> 사용자가 직접 설치를 실행한 경우에만 GitHub에서 공식 무수정 OBS Studio 32.2.2 포터블 아카이브를 받아 SHA-256 해시와 게시자 서명을 검증합니다.</li>
+  <li><strong>외부 링크:</strong> Discord, X, 스토어, 릴리스 버튼을 클릭한 경우에만 기본 웹 브라우저로 이동합니다.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>3. 선택적 트래킹 데이터 기부 (「트래킹 개선에 참여」)</h2>
+<div class="notice">
+  <strong>완전 선택(기본값: 꺼짐):</strong> 사용자가 직접 <strong>설정 → 트래킹 개선에 참여</strong>를 켜기 전까지 수집 워커는 실행되지 않으며 어떠한 샘플 수집이나 업로드도 이루어지지 않습니다.
+</div>
+
+<h3>3.1 활성화 시 수집되는 항목</h3>
+<ul>
+  <li><strong>얼굴 크롭 이미지(<code>384×384</code> JPEG):</strong> 감지된 얼굴 주변(눈, 눈썹, 코, 볼, 입, 혀 포함)을 정사각형으로 잘라낸 이미지입니다. 혀·볼·눈 깜빡임·표정 모델을 왜곡 없이 학습하기 위해 사용하며, 전체 카메라 화면과 방 배경은 인코딩 전에 제거됩니다.</li>
+  <li><strong>트래킹 및 자세 메타데이터:</strong> 크롭 좌표계 기준 478개 얼굴 랜드마크, 머리 회전 각도(<code>yaw</code>, <code>pitch</code>, <code>roll</code>), 자세 특징 벡터(<code>cheek_pose16</code>, <code>eye_pose16</code>), 현재 모델 예측값(<code>face_52</code>, <code>tongue_6</code>, <code>cheeks_10</code>), 표정 다양성 태그(예: <code>auto_tongue_roll</code>, <code>auto_wink</code>, <code>auto_low_light</code>), 평균 밝기, 카메라 해상도, 앱 버전.</li>
+  <li><strong>임시 세션 난수(<code>session_nonce</code>):</strong> RAM에서만 생성되는 일회성 랜덤 토큰(재시작 또는 기능 해제 시 교체)으로, 학습/검증 데이터 분할 시 동일 세션 분리를 위해서만 사용됩니다.</li>
+</ul>
+
+<h3>3.2 절대 수집하지 않는 정보</h3>
+<ul>
+  <li>전체 웹캠 프레임, 방 배경, 화면 캡처, 마이크 음성은 절대 포함되지 않습니다.</li>
+  <li>실명, 이메일, BOOTH / Discord / VRChat 계정명, VRChat 아바타 ID, 웹캠 장치명, OS 사용자명, 하드웨어 시리얼 및 영구적 사용자/기기 식별자는 절대 포함되지 않습니다.</li>
+  <li><em>네트워크 전송 안내:</em> 일반 HTTPS 통신과 마찬가지로 TLS 종료, DDoS 방어 및 요청 속도 제한을 위해 Cloudflare와 리버스 프록시가 일시적 연결 정보(IP 주소 등)를 처리할 수 있으나, 이는 기부 번들에 저장되지 않으며 복호화된 학습 데이터와 연결되지 않습니다.</li>
+</ul>
+
+<h3>3.3 공개 키 종단간 암호화 및 영지식(Zero-Knowledge) 서버</h3>
+<ul>
+  <li><strong>메모리 전용 버퍼링:</strong> 샘플은 로컬 디스크에 쓰지 않고 RAM에만 보관되며 전송 빈도가 엄격히 제한됩니다(샘플 간 최소 8초, 배치당 최대 16개, 업로드 간 최소 3분, 세션당 최대 6배치, 1회 최대 4 MiB). 업로드 완료 또는 기능 해제 즉시 메모리에서 삭제됩니다.</li>
+  <li><strong>클라이언트 측 밀봉 암호화:</strong> PC를 떠나기 전에 매 배치마다 일회성 키로 <strong>X25519 ECDH + HKDF-SHA256 + ChaCha20-Poly1305</strong>(헤더 인증 <code>NFTE</code> v1 형식)를 적용해 앱에 내장된 개발자 공개 키로 암호화하며, 평문 데이터는 즉시 폐기합니다.</li>
+  <li><strong>영지식 수신 서버:</strong> 업로드된 파일은 <code>https://lab.nyades.dev/ft-donations/v1/upload</code>의 격리된 읽기 전용 컨테이너로 전달되며, 이 컨테이너는 <strong>복호화 개인 키를 보유하지 않습니다</strong>. 헤더와 용량만 검증한 뒤 암호화된 <code>.nfte</code> 파일(권한 <code>0600</code>)로 저장하므로 서버에서 내용을 복호화하거나 열람할 수 없습니다.</li>
+  <li><strong>학습 직전 오프라인 복호화:</strong> 복호화 개인 키는 수신 컨테이너 외부에 분리 보관되며 모델 학습 직전에만 사용합니다.</li>
+</ul>
+
+<h3>3.4 이용 목적, 보관 및 제3자 제공 금지</h3>
+<ul>
+  <li>기부된 데이터는 Nyades FT 페이스 트래킹 신경망 모델(혀, 볼, 눈 깜빡임, 표정, 저조도 및 각도 대응)의 학습·보정·평가 목적<strong>에만</strong> 사용됩니다.</li>
+  <li>복호화된 학습 배치는 Nyades FT 모델 학습 목적에 한해 개발자가 접근을 통제하는 비공개 저장소 및 GPU 학습 환경(예: 비공개 Google Drive 및 Google Colab)에서 처리될 수 있습니다.</li>
+  <li>데이터를 <strong>판매하거나, 광고주·데이터 브로커 등 제3자에게 제공하거나, 원본 얼굴 이미지를 공개하거나, 얼굴 인식·신원 확인·사용자 프로파일링에 사용하는 일</strong>은 절대 없습니다.</li>
+  <li>배포되는 Nyades FT 모델 파일에는 통계적 신경망 가중치만 포함되며 사용자 사진은 저장되지 않습니다.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>4. 사용자 제어권 및 익명성 관련 중요 안내</h2>
+<ul>
+  <li><strong>언제든 중단 가능:</strong> <strong>설정 → 트래킹 개선에 참여</strong>를 끄면 수집이 즉시 중단되고 RAM에 남아 있던 미전송 샘플도 즉시 삭제됩니다.</li>
+  <li><strong>로컬 데이터 삭제:</strong> <strong>설정 → 모든 앱 데이터 삭제</strong>로 모든 로컬 설정, 프리셋 및 로그를 제거할 수 있습니다.</li>
+</ul>
+<div class="notice">
+  <strong>업로드 완료 데이터 삭제에 관한 중요 안내:</strong> 얼굴 크롭 이미지는 민감한 개인·생체 관련 시각 정보이지만, Nyades FT는 의도적으로 <strong>계정, 이름, 영구적 기기 식별자를 전혀 첨부하지 않습니다</strong>. 이러한 익명 구조로 인해 이미 암호화되어 업로드된 배치는 <strong>사후에 특정 개인과 매칭해 선별 조회·삭제하는 것이 기술적으로 불가능합니다</strong>. 이 조건에 동의하시는 경우에만 「트래킹 개선에 참여」 기능을 켜 주시고, 원치 않으시면 꺼진 상태로 유지해 주세요.
+</div>
+</section>
+
+<section class="card">
+<h2>5. 연령 제한 및 제3자 동의</h2>
+<ul>
+  <li><strong>만 18세 미만</strong>(또는 거주 국가·지역에서 개인/생체 정보 처리에 동의할 수 있는 법정 연령 미만)인 경우 「트래킹 개선에 참여」 기능을 활성화하지 마세요.</li>
+  <li>동의하지 않은 다른 사람이 웹캠 화면에 자주 등장하는 환경에서는 데이터 기부를 켜지 마세요.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>6. 방침 변경 및 문의</h2>
+<p>기능이나 데이터 처리 방식이 변경될 경우 본 문서를 업데이트하며 상단의 최종 수정일을 갱신합니다.</p>
+<p>Nyades FT의 개인정보 및 데이터 처리와 관련한 문의는 개발자(<strong>Nyades</strong>)에게 연락해 주세요.</p>
+<ul>
+  <li>Discord: <a href="https://discord.gg/wFjynVpjX8">https://discord.gg/wFjynVpjX8</a></li>
+  <li>BOOTH: <a href="https://nyades.booth.pm/items/8922059">https://nyades.booth.pm/items/8922059</a></li>
+  <li>GitHub: <a href="https://github.com/N1ades/VERSIONS">https://github.com/N1ades/VERSIONS</a></li>
+</ul>
+</section>
+
+<section class="card foot">
+  <p><a href="../../ko/">Nyades FT 페이지로 돌아가기</a> · <a href="https://github.com/N1ades/VERSIONS/blob/main/docs/FT/privacy/PRIVACY.md">GitHub에서 Markdown 버전 보기</a></p>
+</section>
+
+</main>
+</body>
+</html>

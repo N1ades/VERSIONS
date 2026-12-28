@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyades FT — Политика обработки персональных данных и конфиденциальности</title>
+<meta name="description" content="Как Nyades FT обрабатывает видео с веб-камеры, звук микрофона, локальные настройки и добровольную зашифрованную отправку данных для улучшения трекинга.">
+<link rel="alternate" hreflang="ja" href="https://n1ades.github.io/VERSIONS/FT/privacy/ja/">
+<link rel="alternate" hreflang="en" href="https://n1ades.github.io/VERSIONS/FT/privacy/en/">
+<link rel="alternate" hreflang="ru" href="https://n1ades.github.io/VERSIONS/FT/privacy/ru/">
+<link rel="alternate" hreflang="ko" href="https://n1ades.github.io/VERSIONS/FT/privacy/ko/">
+<style>
+  :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #666; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; --soft: #f8f9fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16171a; --card: #202227; --text: #e8e8ea; --muted: #9a9ca3; --line: #33353c; --link: #5cb8ff; --soft: #262930; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.75 "Segoe UI", "Hiragino Kaku Gothic ProN", "Malgun Gothic", Meiryo, sans-serif; }
+  .bar { position: sticky; top: 0; z-index: 1; background: color-mix(in srgb, var(--card) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar-inner { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+  .brand { font-weight: 700; font-size: 15px; margin-right: auto; white-space: nowrap; color: var(--text); text-decoration: none; }
+  .langs { display: flex; gap: 2px; font-size: 13px; flex-wrap: wrap; }
+  .langs a, .langs span { padding: 4px 8px; border-radius: 4px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .langs span { color: var(--text); background: var(--bg); font-weight: 600; }
+  .langs a:hover { color: var(--text); }
+  .booth { display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: 13px; padding: 8px 14px; border-radius: 6px; white-space: nowrap; }
+  .booth:hover { background: var(--accent-hover); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  .card { background: var(--card); border-radius: 6px; padding: 24px; margin-bottom: 16px; }
+  h1 { font-size: 22px; line-height: 1.4; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0; }
+  h2 { font-size: 17px; line-height: 1.4; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 14px; line-height: 1.5; margin: 16px 0 6px; }
+  p { margin: 0 0 10px; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+  ul { margin: 6px 0 12px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  .notice { border-left: 3px solid var(--accent); background: var(--soft); padding: 12px 14px; border-radius: 0 4px 4px 0; margin: 12px 0; }
+  code { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 12.5px; background: var(--soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+  a { color: var(--link); }
+  .foot { text-align: center; color: var(--muted); font-size: 13px; }
+  .foot p { margin: 4px 0; }
+  @media (max-width: 560px) { .brand { display: none; } .bar-inner { justify-content: space-between; } .bar .booth { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-inner">
+  <a class="brand" href="../../ru/">Nyades FT</a>
+  <nav class="langs" aria-label="Language">
+    <a href="../ja/" lang="ja">日本語</a>
+    <a href="../en/" lang="en">English</a>
+    <span aria-current="page">Русский</span>
+    <a href="../ko/" lang="ko">한국어</a>
+  </nav>
+  <a class="booth" href="../../ru/">Страница программы</a>
+</div></header>
+
+<main class="wrap">
+
+<section class="card">
+  <h1>Nyades FT — Политика обработки персональных данных</h1>
+  <p class="meta">Дата вступления в силу и обновления: 2026-12-28 · Действует для Nyades FT (Windows, Linux и пакета для Unity)</p>
+</section>
+
+<section class="card">
+<h2>Кратко о главном</h2>
+<p>Nyades FT спроектирован для полностью локального трекинга лица на вашем ПК:</p>
+<ul>
+  <li><strong>По умолчанию всё локально:</strong> видео с веб-камеры и звук микрофона (для функции «Виземы (микрофон)») обрабатываются исключительно на вашем компьютере. Ни видео, ни аудио не сохраняются на диск и никуда не отправляются.</li>
+  <li><strong>Без аккаунтов и рекламы:</strong> приложение не требует регистрации и не содержит рекламных SDK или сторонней аналитики.</li>
+  <li><strong>Улучшение трекинга выключено по умолчанию:</strong> только если вы сами включите переключатель <strong>Настройки → Помочь улучшить трекинг</strong>, приложение будет отправлять <strong>зашифрованные публичным ключом обрезанные кадры лица</strong> и метаданные трекинга для обучения нейросетей.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>1. Локальная обработка (режим по умолчанию)</h2>
+<p>При стандартных настройках вся обработка изображения и звука происходит только на вашем ПК:</p>
+<ul>
+  <li><strong>Видео с веб-камеры:</strong> поступает в оперативную память и обрабатывается встроенными нейросетями (на CPU через LiteRT / XNNPACK или на GPU в Windows через ONNX Runtime / DirectML). Кадры не записываются на диск и не передаются по сети.</li>
+  <li><strong>Микрофон («Виземы (микрофон)», опционально):</strong> при включении моно-сигнал 16 кГц анализируется в реальном времени в RAM для определения 15 речевых визем. Аудиозапись никогда не сохраняется на диск и не отправляется на сервер.</li>
+  <li><strong>Только локальный вывод:</strong> параметры трекинга передаются исключительно по локальному интерфейсу (<code>127.0.0.1</code>) в VRChat (OSC / UDP) и/или VTube Studio (Plugin API WebSocket).</li>
+  <li><strong>Виртуальная камера (опционально):</strong> локально накладывает маску на лицо и передаёт кадр только локальным приложениям на вашем ПК (например, VRChat Selfie Expression).</li>
+  <li><strong>Локальные настройки и логи:</strong> хранятся только на вашем устройстве:
+    <ul>
+      <li>Windows: <code>%APPDATA%\com.user.nyades-vrchat-face-tracking</code> и <code>%LOCALAPPDATA%\com.user.nyades-vrchat-face-tracking</code></li>
+      <li>Linux: <code>~/.config/com.user.nyades-vrchat-face-tracking</code>, <code>~/.local/share/com.user.nyades-vrchat-face-tracking</code> и <code>~/.cache/com.user.nyades-vrchat-face-tracking</code></li>
+    </ul>
+    Все локальные данные (настройки, пресеты аватаров и логи) можно полностью удалить в любой момент кнопкой <strong>Настройки → Удалить все данные приложения</strong>.
+  </li>
+</ul>
+</section>
+
+<section class="card">
+<h2>2. Служебные сетевые запросы (без персональных данных)</h2>
+<p>Даже при выключенной помощи в улучшении трекинга приложение может выполнять ограниченные служебные HTTPS-запросы:</p>
+<ul>
+  <li><strong>Проверка обновлений:</strong> запрашивает манифесты версий с <code>raw.githubusercontent.com/N1ades/VERSIONS</code>, <code>api.github.com/repos/N1ades/VERSIONS/releases</code> и резервного <code>lab.nyades.dev</code>, а при обновлении скачивает релиз с <code>github.com/N1ades/VERSIONS/releases</code>. Данные лица и идентификаторы пользователя не передаются. Автопроверку можно полностью отключить в <strong>Настройки → Обновления → Выкл.</strong>.</li>
+  <li><strong>Опциональная установка компонента OBS Virtual Camera (Windows):</strong> только по вашему явному действию скачивается официальный неизменённый портативный архив OBS Studio 32.2.2 с GitHub с проверкой контрольной суммы SHA-256 и цифровой подписи издателя.</li>
+  <li><strong>Внешние ссылки:</strong> переходы в Discord, X/Twitter, магазины и список релизов открываются в вашем браузере только по клику.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>3. Добровольная отправка данных («Помочь улучшить трекинг»)</h2>
+<div class="notice">
+  <strong>Строго добровольно (выключено по умолчанию):</strong> пока вы сами не включите <strong>Настройки → Помочь улучшить трекинг</strong>, фоновый сборщик не запускается, кадры не отбираются и никакие запросы на сервер не отправляются.
+</div>
+
+<h3>3.1 Какие данные отправляются при включении</h3>
+<ul>
+  <li><strong>Обрезанные кадры лица (<code>384×384</code> JPEG):</strong> плотная обрезка вокруг обнаруженного лица (включая глаза, брови, нос, щёки, рот и язык), необходимая для точного обучения моделей языка, щёк, закрытия глаз и мимики без геометрических искажений. Полный кадр камеры и фон комнаты отбрасываются ещё до кодирования.</li>
+  <li><strong>Числовые метаданные трекинга и позы:</strong> координаты 478 лицевых точек в системе координат кропа, углы поворота головы (<code>yaw</code>, <code>pitch</code>, <code>roll</code>), компактные векторы позы (<code>cheek_pose16</code>, <code>eye_pose16</code>), текущие предсказания моделей (<code>face_52</code>, <code>tongue_6</code>, <code>cheeks_10</code>), тег разнообразия выражения (например, <code>auto_tongue_roll</code>, <code>auto_wink</code>, <code>auto_low_light</code>), средняя яркость кадра, разрешение камеры и версия приложения.</li>
+  <li><strong>Временный идентификатор сессии (<code>session_nonce</code>):</strong> случайный токен, создаваемый только в RAM (сбрасывается при перезапуске или выключении опции) исключительно для корректного разделения обучающей и проверочной выборок.</li>
+</ul>
+
+<h3>3.2 Что НИКОГДА не включается в отправку</h3>
+<ul>
+  <li>Никогда не отправляются полный кадр веб-камеры, фон комнаты, снимки экрана и звук с микрофона.</li>
+  <li>Никогда не отправляются ваше имя, email, логин BOOTH / Discord / VRChat, ID аватара VRChat, название модели веб-камеры, имя пользователя ОС, серийные номера оборудования и любые постоянные ID пользователя или устройства.</li>
+  <li><em>Примечание о сетевом транспорте:</em> как и при любом HTTPS-запросе, временные сетевые метаданные (например, IP-адрес) обрабатываются Cloudflare и нашим прокси-сервером исключительно для TLS, защиты от DDoS и ограничения частоты запросов; они не сохраняются внутри бандлов и не связываются с расшифрованными обучающими данными.</li>
+</ul>
+
+<h3>3.3 Сквозное шифрование публичным ключом и zero-knowledge сервер</h3>
+<ul>
+  <li><strong>Буферизация только в RAM:</strong> отобранные сэмплы хранятся только в оперативной памяти клиента (на локальный диск не записываются), строго ограничены по частоте (не чаще 1 сэмпла раз в 8 с, до 16 сэмплов в пакете, не чаще 1 отправки раз в 3 мин, не более 6 пакетов за сессию, не более 4 МБ на пакет) и сразу очищаются после отправки или выключения опции.</li>
+  <li><strong>Шифрование на устройстве пользователя:</strong> до отправки каждый пакет шифруется в памяти с помощью одноразового обмена ключами <strong>X25519 ECDH + HKDF-SHA256 + ChaCha20-Poly1305</strong> (аутентифицированный контейнер <code>NFTE</code> v1) на вшитый в приложение публичный ключ разработчика. Незашифрованные данные немедленно удаляются из памяти.</li>
+  <li><strong>Zero-knowledge сервер приёма:</strong> зашифрованные пакеты поступают на <code>https://lab.nyades.dev/ft-donations/v1/upload</code> в изолированный read-only контейнер, у которого <strong>нет приватного ключа расшифровки</strong>. Сервер проверяет только заголовок контейнера и лимиты размера, сохраняет непрозрачные файлы <code>.nfte</code> (права <code>0600</code>) и технически не может расшифровать или просмотреть их содержимое.</li>
+  <li><strong>Расшифровка только перед обучением:</strong> приватный ключ хранится отдельно вне контейнера приёма и применяется исключительно непосредственно перед обучением моделей.</li>
+</ul>
+
+<h3>3.4 Цели использования, хранение и запрет передачи третьим лицам</h3>
+<ul>
+  <li>Данные используются <strong>исключительно</strong> для обучения, калибровки и тестирования нейросетей трекинга лица Nyades FT (повышение точности трекинга языка, щёк, моргания, мимики, работы при слабом освещении и больших углах поворота головы).</li>
+  <li>Расшифрованные обучающие батчи могут временно храниться и обрабатываться в приватных хранилищах и GPU-средах разработчика с ограниченным доступом (включая приватный Google Drive и Google Colab) исключительно для обучения моделей Nyades FT.</li>
+  <li>Данные <strong>никогда не продаются</strong>, <strong>не передаются</strong> рекламным сетям, брокерам данных или сторонним лицам, <strong>не публикуются в открытом доступе</strong> в виде изображений лиц и <strong>не используются для распознавания личности, идентификации или профилирования пользователей</strong>.</li>
+  <li>Файлы моделей в составе Nyades FT содержат только статистические веса нейросетей и не хранят фотографии пользователей.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>4. Управление данными и важное уведомление об анонимности</h2>
+<ul>
+  <li><strong>Отказ в любой момент:</strong> вы можете отключить <strong>Настройки → Помочь улучшить трекинг</strong> в любую секунду — сбор мгновенно прекращается, неотправленный буфер в RAM очищается, и новые отправки больше не выполняются.</li>
+  <li><strong>Удаление локальных данных:</strong> кнопка <strong>Настройки → Удалить все данные приложения</strong> удаляет все локальные настройки, пресеты и журналы.</li>
+</ul>
+<div class="notice">
+  <strong>Важно об уже отправленных пакетах:</strong> несмотря на то что обрезанное изображение лица относится к чувствительным (биометрическим) визуальным данным, Nyades FT намеренно <strong>не привязывает к отправкам аккаунт, имя или постоянный идентификатор устройства</strong>. Из-за такой анонимности после загрузки зашифрованного пакета технически <strong>невозможно сопоставить его с конкретным человеком</strong>, чтобы выборочно найти и удалить прошлые отправки. Включайте опцию <strong>«Помочь улучшить трекинг»</strong> только в том случае, если вы согласны с этими условиями; в противном случае оставьте её выключенной.
+</div>
+</section>
+
+<section class="card">
+<h2>5. Возрастные ограничения и третьи лица в кадре</h2>
+<ul>
+  <li><strong>Не включайте</strong> опцию «Помочь улучшить трекинг», если вам меньше <strong>18 лет</strong> (или вы не достигли установленного законом вашей страны возраста самостоятельного согласия на обработку персональных/биометрических данных).</li>
+  <li><strong>Не включайте</strong> отправку данных, если в кадр вашей веб-камеры регулярно попадают другие люди, не давшие на это согласия.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>6. Изменения политики и контакты</h2>
+<p>При изменении функциональности или порядка обработки данных этот документ обновляется по текущему адресу с указанием новой даты вверху страницы.</p>
+<p>По любым вопросам, связанным с конфиденциальностью и данными в Nyades FT, свяжитесь с разработчиком (<strong>Nyades</strong>):</p>
+<ul>
+  <li>Discord: <a href="https://discord.gg/wFjynVpjX8">https://discord.gg/wFjynVpjX8</a></li>
+  <li>BOOTH: <a href="https://nyades.booth.pm/items/8922059">https://nyades.booth.pm/items/8922059</a></li>
+  <li>GitHub: <a href="https://github.com/N1ades/VERSIONS">https://github.com/N1ades/VERSIONS</a></li>
+</ul>
+</section>
+
+<section class="card foot">
+  <p><a href="../../ru/">Вернуться на страницу Nyades FT</a> · <a href="https://github.com/N1ades/VERSIONS/blob/main/docs/FT/privacy/PRIVACY.md">Версия в Markdown на GitHub</a></p>
+</section>
+
+</main>
+</body>
+</html>

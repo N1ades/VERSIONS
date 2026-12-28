@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyades FT — 個人データおよびプライバシーポリシー</title>
+<meta name="description" content="Nyades FTにおけるWebカメラ映像・マイク音声・ローカル設定の取り扱い、および任意で有効化できる公開鍵暗号化データ提供の仕組みについて説明します。">
+<link rel="alternate" hreflang="ja" href="https://n1ades.github.io/VERSIONS/FT/privacy/ja/">
+<link rel="alternate" hreflang="en" href="https://n1ades.github.io/VERSIONS/FT/privacy/en/">
+<link rel="alternate" hreflang="ru" href="https://n1ades.github.io/VERSIONS/FT/privacy/ru/">
+<link rel="alternate" hreflang="ko" href="https://n1ades.github.io/VERSIONS/FT/privacy/ko/">
+<style>
+  :root { --bg: #f4f5f7; --card: #fff; --text: #222; --muted: #666; --line: #e5e5e5; --accent: #fc4d50; --accent-hover: #e8383b; --link: #0096fa; --soft: #f8f9fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16171a; --card: #202227; --text: #e8e8ea; --muted: #9a9ca3; --line: #33353c; --link: #5cb8ff; --soft: #262930; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.75 "Segoe UI", "Hiragino Kaku Gothic ProN", "Malgun Gothic", Meiryo, sans-serif; }
+  .bar { position: sticky; top: 0; z-index: 1; background: color-mix(in srgb, var(--card) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar-inner { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+  .brand { font-weight: 700; font-size: 15px; margin-right: auto; white-space: nowrap; color: var(--text); text-decoration: none; }
+  .langs { display: flex; gap: 2px; font-size: 13px; flex-wrap: wrap; }
+  .langs a, .langs span { padding: 4px 8px; border-radius: 4px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .langs span { color: var(--text); background: var(--bg); font-weight: 600; }
+  .langs a:hover { color: var(--text); }
+  .booth { display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: 13px; padding: 8px 14px; border-radius: 6px; white-space: nowrap; }
+  .booth:hover { background: var(--accent-hover); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  .card { background: var(--card); border-radius: 6px; padding: 24px; margin-bottom: 16px; }
+  h1 { font-size: 22px; line-height: 1.4; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0; }
+  h2 { font-size: 17px; line-height: 1.4; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 14px; line-height: 1.5; margin: 16px 0 6px; }
+  p { margin: 0 0 10px; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+  ul { margin: 6px 0 12px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  .notice { border-left: 3px solid var(--accent); background: var(--soft); padding: 12px 14px; border-radius: 0 4px 4px 0; margin: 12px 0; }
+  code { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 12.5px; background: var(--soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+  a { color: var(--link); }
+  .foot { text-align: center; color: var(--muted); font-size: 13px; }
+  .foot p { margin: 4px 0; }
+  @media (max-width: 560px) { .brand { display: none; } .bar-inner { justify-content: space-between; } .bar .booth { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-inner">
+  <a class="brand" href="https://nyades.booth.pm/items/8922059">Nyades FT</a>
+  <nav class="langs" aria-label="Language">
+    <span aria-current="page">日本語</span>
+    <a href="../en/" lang="en">English</a>
+    <a href="../ru/" lang="ru">Русский</a>
+    <a href="../ko/" lang="ko">한국어</a>
+  </nav>
+  <a class="booth" href="https://nyades.booth.pm/items/8922059">BOOTH商品ページ ↗</a>
+</div></header>
+
+<main class="wrap">
+
+<section class="card">
+  <h1>Nyades FT — 個人データおよびプライバシーポリシー</h1>
+  <p class="meta">発効・最終更新日: 2026-12-28 · 対象: Nyades FT（Windows / Linux / Unityエディタ版）</p>
+</section>
+
+<section class="card">
+<h2>概要（要点）</h2>
+<p>Nyades FTは、お使いのPC内で完結するローカル処理を基本として設計されています。</p>
+<ul>
+  <li><strong>初期設定では完全ローカル処理:</strong> Webカメラ映像および任意の「マイクビゼーム」音声はPC内でのみ処理されます。初期設定のままでは映像・音声がディスクへ保存されたり外部へ送信されることはありません。</li>
+  <li><strong>アカウント不要・広告トラッカーなし:</strong> ログイン不要で動作し、広告SDKや第三者の行動追跡ツールは含まれていません。</li>
+  <li><strong>データ提供は初期設定オフ（完全任意）:</strong> ユーザーが明示的に <strong>設定 → トラッキング改善に協力</strong> をオンにした場合に限り、モデル精度向上のために<strong>公開鍵で暗号化された顔クロップ画像</strong>とトラッキングメタデータを送信します。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>1. ローカル処理（初期設定モード）</h2>
+<p>初期設定では、すべての顔トラッキングおよび音声ビゼーム処理はお使いのPC内で完結します。</p>
+<ul>
+  <li><strong>Webカメラ映像:</strong> メモリ上でのみ読み込み、内蔵モデル（CPUはLiteRT / XNNPACK、Windows GPUはONNX Runtime / DirectML）で推論します。映像フレームがディスクへ保存されたり外部へ送信されることはありません。</li>
+  <li><strong>マイク音声（マイクビゼーム・任意機能）:</strong> 有効時は16 kHzモノラル音声をRAM上でリアルタイム解析し、15種類の口形（ビゼーム）を推定します。音声データは一切保存・送信されません。</li>
+  <li><strong>ローカル通信のみ:</strong> トラッキング値はローカルループバック（<code>127.0.0.1</code>）経由でのみVRChat（OSC / UDP）およびVTube Studio（Plugin API WebSocket）へ送信されます。</li>
+  <li><strong>仮想カメラ（任意機能）:</strong> PC内でローカルに顔へマスクを適用し、同一PC上のアプリ（VRChat Selfie Expressionなど）へのみ出力します。</li>
+  <li><strong>ローカル設定・ログ:</strong> 設定値、アバター別キャリブレーション、診断ログはお使いの端末内にのみ保存されます。
+    <ul>
+      <li>Windows: <code>%APPDATA%\com.user.nyades-vrchat-face-tracking</code> および <code>%LOCALAPPDATA%\com.user.nyades-vrchat-face-tracking</code></li>
+      <li>Linux: <code>~/.config/com.user.nyades-vrchat-face-tracking</code>、<code>~/.local/share/com.user.nyades-vrchat-face-tracking</code>、<code>~/.cache/com.user.nyades-vrchat-face-tracking</code></li>
+    </ul>
+    <strong>設定 → すべてのアプリデータを消去</strong> からいつでも完全に削除できます。
+  </li>
+</ul>
+</section>
+
+<section class="card">
+<h2>2. 通常のネットワーク通信（生体・顔データを含まないもの）</h2>
+<p>データ提供がオフの場合でも、以下の用途に限り最小限のHTTPS通信を行うことがあります。</p>
+<ul>
+  <li><strong>アップデート確認:</strong> <code>raw.githubusercontent.com/N1ades/VERSIONS</code>、<code>api.github.com/repos/N1ades/VERSIONS/releases</code> およびフォールバック先 <code>lab.nyades.dev</code> からバージョン情報を取得し、更新実行時に <code>github.com/N1ades/VERSIONS/releases</code> からパッケージをダウンロードします。顔データやユーザーIDは送信しません。自動確認は <strong>設定 → アップデート → オフ</strong> で完全に無効化できます。</li>
+  <li><strong>OBS仮想カメラ単体インストール（Windows・任意）:</strong> ユーザーが明示的に実行した場合のみ、GitHub上の公式OBS Studio 32.2.2ポータブルアーカイブを取得し、SHA-256ハッシュおよび発行元署名を検証して導入します。</li>
+  <li><strong>外部リンク:</strong> Discord・X・ストア・リリースページ等のボタンを押した場合のみ、既定のブラウザで対象URLを開きます。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>3. 任意のトラッキング改善データ提供（「トラッキング改善に協力」）</h2>
+<div class="notice">
+  <strong>完全オプトイン（初期設定はオフ）:</strong> ユーザーが手動で <strong>設定 → トラッキング改善に協力</strong> を有効にしない限り、収集スレッドは起動せず、サンプル取得およびネットワーク送信は一切行われません。
+</div>
+
+<h3>3.1 有効時に送信されるデータ</h3>
+<ul>
+  <li><strong>顔クロップ画像（<code>384×384</code> JPEG）:</strong> 検出された顔周辺（目・眉・鼻・頬・口・舌を含む）を正方形に切り出した画像。舌・頬・まばたき・表情モデルを歪みなく学習するために使用します。カメラ全体フレームや部屋の背景はエンコード前に破棄されます。</li>
+  <li><strong>トラッキング・姿勢メタデータ:</strong> クロップ座標系の478点顔ランドマーク、頭部角度（<code>yaw</code> / <code>pitch</code> / <code>roll</code>）、姿勢特徴量（<code>cheek_pose16</code> / <code>eye_pose16</code>）、現行モデルの推定値（<code>face_52</code> / <code>tongue_6</code> / <code>cheeks_10</code>）、表現多様性タグ（例: <code>auto_tongue_roll</code>、<code>auto_wink</code>、<code>auto_low_light</code>）、平均輝度、カメラ解像度、アプリバージョン。</li>
+  <li><strong>一時的なセッションノンス（<code>session_nonce</code>）:</strong> RAM上でのみ生成されるランダム文字列（再起動または機能オフ時に再生成）。学習データと検証データの分割時に同一セッションが混ざるのを防ぐ目的のみに使用します。</li>
+</ul>
+
+<h3>3.2 一切含まれない情報</h3>
+<ul>
+  <li>カメラ全体フレーム、部屋の背景、画面キャプチャ、マイク音声は一切含まれません。</li>
+  <li>氏名、メールアドレス、BOOTH / Discord / VRChatアカウント名、VRChatアバターID、Webカメラ機種名、OSユーザー名、ハードウェアID、永続的なユーザー／端末識別子は一切含まれません。</li>
+  <li><em>通信経路に関する注記:</em> 通常のHTTPS通信と同様に、TLS終端・DDoS対策・レート制限のためCloudflareおよびリバースプロキシが一時的な接続情報（IPアドレス等）を処理しますが、これらはデータバンドル内には保存されず、復号後の学習データとも紐付けられません。</li>
+</ul>
+
+<h3>3.3 公開鍵エンドツーエンド暗号化とゼロ知識サーバー</h3>
+<ul>
+  <li><strong>メモリ上のみでのバッチ処理:</strong> サンプルはRAM上のみに保持され（ローカルディスクへ書き出しません）、送信頻度も厳格に制限されています（サンプル間隔8秒以上、1バッチ最大16サンプル、送信間隔3分以上、1セッション最大6バッチ、1回4 MiB以下）。送信完了時または機能オフ時に即座に破棄されます。</li>
+  <li><strong>クライアント側での暗号化:</strong> PCから送信する前に、毎回生成する一時鍵を用いた <strong>X25519 ECDH + HKDF-SHA256 + ChaCha20-Poly1305</strong>（ヘッダ認証付き <code>NFTE</code> v1 形式）でアプリ内蔵の開発者公開鍵により暗号化し、平文データは直ちにメモリから破棄します。</li>
+  <li><strong>ゼロ知識受信サーバー:</strong> 送信先（<code>https://lab.nyades.dev/ft-donations/v1/upload</code>）は<strong>復号用秘密鍵を持たない</strong>隔離された読み取り専用コンテナ上で稼働します。ヘッダ形式とサイズ上限のみを検証し、暗号化された <code>.nfte</code> ファイル（権限 <code>0600</code>）として保存するため、サーバー側で中身を復号・閲覧することはできません。</li>
+  <li><strong>学習直前のみのオフライン復号:</strong> 復号用秘密鍵は受信コンテナ外に分離保管され、モデル学習の直前にのみ使用します。</li>
+</ul>
+
+<h3>3.4 利用目的・保管・第三者提供の禁止</h3>
+<ul>
+  <li>提供されたデータは、Nyades FTの顔トラッキングモデル（舌・頬・まばたき・表情・暗所・角度耐性）の学習・校正・評価<strong>のみ</strong>に使用します。</li>
+  <li>復号後の学習バッチは、Nyades FTモデル学習の目的に限り、開発者が管理するアクセス制限付きの非公開ストレージおよびGPU学習環境（非公開Google Drive / Google Colab等）で処理される場合があります。</li>
+  <li>データを<strong>販売すること、広告業者やデータブローカー等の第三者へ提供すること、顔画像を公開すること、顔認証・個人特定・プロファイリングに使用すること</strong>は一切ありません。</li>
+  <li>アプリに同梱される学習済みモデルには統計的なニューラルネットワークの重みのみが含まれ、ユーザーの顔写真は保存されません。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>4. ユーザーによる管理および匿名性に関する重要なご注意</h2>
+<ul>
+  <li><strong>いつでも停止可能:</strong> <strong>設定 → トラッキング改善に協力</strong> をオフにすれば即座に収集を停止し、RAM内の未送信サンプルを破棄します。</li>
+  <li><strong>ローカルデータの削除:</strong> <strong>設定 → すべてのアプリデータを消去</strong> で設定・プリセット・ログをすべて削除できます。</li>
+</ul>
+<div class="notice">
+  <strong>送信済みデータの削除に関する重要なご案内:</strong> 顔クロップ画像は個人情報・生体情報に関連するデータですが、Nyades FTではプライバシー保護のため、アカウント・氏名・永続的端末IDを一切付与しません。この匿名設計により、一度暗号化送信されたバッチを<strong>後から特定の個人に紐付けて抽出・個別削除することは技術的にできません</strong>。この点をご理解・ご同意いただける場合のみ本機能を有効にしてください。
+</div>
+</section>
+
+<section class="card">
+<h2>5. 年齢制限および第三者の映り込み</h2>
+<ul>
+  <li><strong>18歳未満の方</strong>（またはお住まいの国・地域で個人情報・生体情報の取り扱いに同意できる法定年齢未満の方）は、「トラッキング改善に協力」を有効にしないでください。</li>
+  <li>同意を得ていない他者がWebカメラに映り込む環境では、データ提供を有効にしないでください。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>6. ポリシーの改定およびお問い合わせ</h2>
+<p>機能追加やデータ取扱いの変更に伴い本ポリシーを更新する場合があります。最新版は常に本ページに掲載し、上部の最終更新日を改定します。</p>
+<p>プライバシーや個人データの取り扱いに関するご質問は、開発者（<strong>Nyades</strong>）までお問い合わせください。</p>
+<ul>
+  <li>Discord: <a href="https://discord.gg/wFjynVpjX8">https://discord.gg/wFjynVpjX8</a></li>
+  <li>BOOTH: <a href="https://nyades.booth.pm/items/8922059">https://nyades.booth.pm/items/8922059</a></li>
+  <li>GitHub: <a href="https://github.com/N1ades/VERSIONS">https://github.com/N1ades/VERSIONS</a></li>
+</ul>
+</section>
+
+<section class="card foot">
+  <p><a href="https://nyades.booth.pm/items/8922059">BOOTHの商品ページへ戻る</a> · <a href="https://github.com/N1ades/VERSIONS/blob/main/docs/FT/privacy/PRIVACY.md">GitHub上のMarkdown版を見る</a></p>
+</section>
+
+</main>
+</body>
+</html>
